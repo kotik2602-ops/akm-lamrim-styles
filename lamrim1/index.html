@@ -306,6 +306,11 @@ body{font-weight:500}
 .cyc-grid li:last-child{background:linear-gradient(120deg,#f8e6b4,#f3cfc0)}
 .cyc-grid li:last-child .n{background:var(--burg)}
 
+.mvid{margin-top:28px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:center;border-radius:var(--r-card);background:linear-gradient(160deg,var(--white) 0%,#f8efe2 100%);box-shadow:0 30px 60px -40px rgba(105,35,45,.35);padding:clamp(18px,3vw,34px)}
+.mvid video{width:100%;aspect-ratio:9/16;border-radius:var(--r-card);background:#000;box-shadow:0 30px 60px -30px rgba(105,35,45,.55),0 0 0 1px rgba(221,174,53,.35)}
+.mvid h3{margin:10px 0 14px}
+.mvid .prose p{margin:0}
+@media (max-width:760px){.mvid{grid-template-columns:1fr;text-align:center}.mvid video{max-width:300px;margin:0 auto}}
 /* road to enlightenment */
 .road{position:relative;margin-top:16px;border-radius:var(--r-card);background:linear-gradient(160deg,var(--white) 0%,#f8efe2 100%);box-shadow:0 30px 60px -40px rgba(105,35,45,.35);padding:clamp(18px,3vw,34px);overflow:hidden}
 .road svg{display:block;width:100%;height:auto;overflow:visible}
@@ -1044,6 +1049,14 @@ body{font-weight:500}
           <div class="road-head"><p class="eyebrow">Шаги на&nbsp;пути</p><p class="road-note">Темы Ламрима в&nbsp;том порядке, в&nbsp;котором этот цикл преподавал Геше Майкл</p></div>
           <svg class="rh" viewBox="0 0 1200 700" role="img" aria-label="Шаги на пути Ламрима: шаматха и мудрость, подготовка к медитации, духовный учитель, непостоянство и смерть, прибежище, закон кармы, колесо жизни, бодхичитта, обмен себя на других, шесть совершенств, полное совершенство"></svg>
           <svg class="rv" viewBox="0 0 360 1060" role="img" aria-label="Шаги на пути Ламрима: шаматха и мудрость, подготовка к медитации, духовный учитель, непостоянство и смерть, прибежище, закон кармы, колесо жизни, бодхичитта, обмен себя на других, шесть совершенств, полное совершенство"></svg>
+        </div>
+        <div class="mvid">
+          <video controls playsinline preload="none" poster="video/maria_meditation_ru.jpg" aria-label="Видео: Мария Мёртл о медитации"><source src="video/maria_meditation_ru.mp4" type="video/mp4"></video>
+          <div>
+            <p class="eyebrow">Мария Мёртл о&nbsp;медитации</p>
+            <h3>«Я не&nbsp;представляю, как можно жить без&nbsp;медитации»</h3>
+            <div class="prose"><p>Мария Мёртл медитирует каждый день уже 14&nbsp;лет. В&nbsp;этом коротком видео она рассказывает, почему медитация&nbsp;— не&nbsp;что-то отдельное от&nbsp;жизни, а&nbsp;тренировка внимания: как вовремя замечать негативные мысли, переключать фокус и&nbsp;почему именно с&nbsp;медитации начинается наш цикл Ламрима.</p></div>
+          </div>
         </div>
       </div>
     </section>
