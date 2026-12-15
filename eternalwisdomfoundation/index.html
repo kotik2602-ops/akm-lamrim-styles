@@ -350,6 +350,11 @@ b,strong{font-weight:800}
 .marks{display:flex;justify-content:space-between;margin-top:34px;font-size:12.5px;color:var(--text-lm);gap:8px}
 .marks span{text-align:center}
 .marks b{display:block;color:var(--text-l);font-family:var(--display);font-size:14px;white-space:nowrap}
+.inflow{border-top:1px solid var(--line-l);padding-top:18px;display:grid;gap:10px}
+.inflow ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.inflow li{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:baseline;font-size:14px;color:var(--text-lm);line-height:1.35}
+.inflow li b{font-family:var(--display);color:var(--gold-l);font-size:16px;white-space:nowrap}
+.inflow p{margin:4px 0 0;font-size:13.5px;color:var(--text-lm)}
 .math{display:grid;gap:12px}
 .math .row{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;border-radius:20px;padding:16px 18px;background:rgba(22,38,54,.6);border:1px solid var(--line-l)}
 .math .row b{font-family:var(--display);font-size:clamp(20px,2vw,26px);color:var(--gold-l);white-space:nowrap}
@@ -574,8 +579,8 @@ b,strong{font-weight:800}
       <p class="d-sub">Мудрость, которая будет светить всегда</p>
       <p class="d-lead">Гарвард и Оксфорд сотни лет живут на доход от своих фондов. Мы строим такой же фонд для АКМ. Ваш взнос сегодня будет помогать людям учиться и через много лет.</p>
       <div class="d-facts">
-        <div><b>140 400 $</b><span>баланс фонда</span></div>
-        <div><b>≈ 8%</b><span>годовых приносит капитал</span></div>
+        <div><b>127 720 $</b><span>капитал фонда</span></div>
+        <div><b>+35%</b><span>рост капитала за 2026 год</span></div>
         <div><b>3 000 000 $</b><span>наша цель</span></div>
       </div>
       <div class="d-ctas">
@@ -619,7 +624,7 @@ b,strong{font-weight:800}
             <div class="arrow"></div>
             <div class="node">
               <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
-              <div><h3>Пассивный доход</h3><p>Сейчас капитал приносит около 8% годовых.</p></div>
+              <div><h3>Пассивный доход</h3><p>Капитал вкладывается и каждый год приносит доход — в 2026 году 3 720 $.</p></div>
             </div>
             <div class="arrow"></div>
             <div class="node">
@@ -749,7 +754,7 @@ b,strong{font-weight:800}
             </div>
             <div class="figs">
               <div><b>2021</b><span>фонд учреждён</span></div>
-              <div><b>100 000+ $</b><span>накоплено за первые 4 года</span></div>
+              <div><b>+33 120 $</b><span>поступило в фонд за 2026 год</span></div>
               <div><b>3 млн $</b><span>сумма, чтобы покрывать все расходы</span></div>
             </div>
           </div>
@@ -776,14 +781,24 @@ b,strong{font-weight:800}
       </div>
       <div class="goal">
         <div class="card glass goal-main reveal" id="goalCard">
-          <span class="eyebrow">Баланс фонда сегодня</span>
-          <div class="goal-sum grad"><span data-count="140400">140 400</span><small> $</small></div>
-          <div class="prog" role="img" aria-label="Собрано 4,7% от цели 3 000 000 долларов"><span class="fill" data-w="4.68"></span><span class="now">4,7% пути</span></div>
+          <span class="eyebrow">Капитал фонда сегодня</span>
+          <div class="goal-sum grad"><span data-count="127720">127 720</span><small> $</small></div>
+          <div class="prog" role="img" aria-label="Собрано 4,3% от цели 3 000 000 долларов"><span class="fill" data-w="4.26"></span><span class="now">4,3% пути</span></div>
           <div class="marks">
             <span><b>2021</b>старт</span>
-            <span><b>100 000 $</b>за 4 года</span>
-            <span><b>140 400 $</b>сегодня</span>
+            <span><b>94 600 $</b>начало 2026</span>
+            <span><b>127 720 $</b>сегодня</span>
             <span><b>3 000 000 $</b>за 20 лет — Академия на доходе фонда</span>
+          </div>
+          <div class="inflow">
+            <span class="eyebrow">Поступления за 2026 год — 33 120 $</span>
+            <ul>
+              <li><b>22 520 $</b><span>взносы участников Карма-клуба пассивного дохода</span></li>
+              <li><b>3 630 $</b><span>прямые пожертвования в фонд</span></li>
+              <li><b>3 250 $</b><span>пожертвования от организаций</span></li>
+              <li><b>3 720 $</b><span>доход от инвестиций</span></li>
+            </ul>
+            <p>Весь рост — за счёт ваших взносов и дохода фонда: капитал за год вырос примерно на 35%.</p>
           </div>
         </div>
         <div class="card glass reveal">
@@ -1000,7 +1015,7 @@ b,strong{font-weight:800}
       <div class="faq">
         <details><summary>Чем фонд отличается от обычного пожертвования?</summary><div class="ans"><p>Обычное пожертвование тратится сразу. Взнос в Фонд Вечной Мудрости становится частью капитала, который не расходуется: Академия использует только доход от него. Поэтому ваш вклад работает каждый год — бесконечно.</p></div></details>
         <details><summary>Как связаны фонд и проект «108 000 Арий»?</summary><div class="ans"><p>Это общее дело Академии. Пожертвования в «108 000 Арий» тоже поступают в Фонд Вечной Мудрости. Подробнее о проекте — на <a href="../108000arias/">его странице</a>.</p></div></details>
-        <details><summary>Сколько уже накоплено и какая цель?</summary><div class="ans"><p>Баланс фонда — 140 400 $. Цель — в течение 20 лет накопить 3 000 000 $: дохода с такой суммы хватит, чтобы покрывать все расходы Академии.</p></div></details>
+        <details><summary>Сколько уже накоплено и какая цель?</summary><div class="ans"><p>Капитал фонда — 127 720 $ (в 2026 году он вырос примерно на 35%). Цель — в течение 20 лет накопить 3 000 000 $: дохода с такой суммы хватит, чтобы покрывать все расходы Академии.</p></div></details>
         <details><summary>Почему лучше ежемесячно?</summary><div class="ans"><p>Регулярные взносы позволяют фонду расти предсказуемо, а с точки зрения семян регулярность делает их сильнее. Разовый вклад тоже очень ценен — любая сумма работает вечно.</p></div></details>
         <details><summary>Где следить за новостями фонда?</summary><div class="ans"><p>В <a href="https://t.me/+K4X97_PJIPwwY2Zi">телеграм-канале фонда</a>.</p></div></details>
         <details><summary>Платёж не проходит — что делать?</summary><div class="ans"><p>Проверьте, есть ли деньги на карте и разрешены ли интернет-платежи. Если банк говорит, что проблема на стороне платёжного сервиса, напишите в поддержку: <a href="https://t.me/Ivanlord">@Ivanlord</a>.</p></div></details>
