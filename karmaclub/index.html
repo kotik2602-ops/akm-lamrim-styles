@@ -584,6 +584,22 @@ p,li{font-size:16.5px}
 .seeds i{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:20px!important;background:radial-gradient(circle at 35% 30%,#2a6b52,#0f3b2c);box-shadow:0 0 0 2px rgba(255,240,200,.7),0 4px 10px -4px rgba(0,0,0,.5)}
 
 .mq span .emo{margin:0 4px 0 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;font-size:inherit}
+
+/* host (ведущая) */
+.host{margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(220px,.62fr) 1.38fr;gap:clamp(20px,4vw,56px);align-items:end;background:rgba(255,255,255,.05);border:1px solid var(--line-l);border-radius:var(--r);padding:clamp(24px,3.5vw,44px) clamp(22px,3.5vw,44px) 0;overflow:hidden;position:relative}
+.host-ph{position:relative;align-self:end;justify-self:center;width:min(330px,100%)}
+.host-ph::before{content:"";position:absolute;left:50%;top:6%;width:118%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(246,220,148,.55),rgba(227,176,75,.18) 45%,transparent 68%);filter:blur(6px)}
+.host-ph img{position:relative;z-index:1;display:block;width:100%;height:auto}
+.host-tx{padding-bottom:clamp(24px,3.5vw,44px);align-self:center}
+.host-name{font-size:clamp(26px,3vw,36px)!important;color:#fbf3dc!important;margin:14px 0 4px}
+.host .subgold{margin-top:0}
+.host-ul{display:grid;gap:9px;margin-top:14px}
+.host-ul li{color:var(--text-lm);font-size:15px;line-height:1.55}
+.host-hl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.host-hl div{background:linear-gradient(135deg,#f7e6b5,#ecd08a 50%,#dcb258);border-radius:18px;padding:14px 16px;box-shadow:0 0 22px -8px rgba(243,210,120,.6)}
+.host-hl b{display:block;font-family:var(--serif);font-weight:800;font-size:20px;color:#0f2e25;margin-bottom:4px}
+.host-hl span{display:block;font-size:14px!important;line-height:1.45!important;color:#3f3212}
+@media(max-width:860px){.host{grid-template-columns:1fr;gap:0}.host-ph{width:min(230px,62vw);order:-1;margin-bottom:-40px;z-index:0}.host-tx{position:relative;z-index:2;padding-bottom:28px}.host-hl{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -695,6 +711,30 @@ p,li{font-size:16.5px}
           <div><b>Среды</b><span>занятия в 14:00 МСК (12:00 по Вене)</span></div>
           <div><b>Каждый день</b><span>живые кофе-медитации с группой</span></div>
           <div><b>31 марта</b><span>праздник и награждение участников</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="host rv">
+      <div class="host-ph"><img src="img/ainur.webp" alt="Айнур Нусипбекова, ведущая курса" loading="lazy" width="442" height="935"></div>
+      <div class="host-tx">
+        <span class="pill">О ведущей курса</span>
+        <h3 class="host-name">Айнур Нусипбекова</h3>
+        <div class="subgold">Ведущая курса «7 тонкостей кофе-медитации»</div>
+        <ul class="ul host-ul">
+          <li>Предприниматель, финансовый коуч, сертифицированный тренер по кармическому менеджменту</li>
+          <li>Прошла 14 курсов Diamond Cutter Institute (DCI) и 9 сессий Седонского колледжа международного менеджмента (SCIM)</li>
+          <li>Более 10 лет применяет принципы Алмазной мудрости в жизни и бизнесе</li>
+          <li>Сертифицированный профессиональный коуч IECA</li>
+          <li>Ex-CEO телевизионной компании Казахстана ID TV</li>
+          <li>Основатель туристического стартапа Tourcenter, удостоенного премии «Лучший туристический стартап Казахстана» в 2018 году</li>
+          <li>Основатель онлайн-школы кармического менеджмента, автор программ «Кислородные деньги» и «Свобода от долгов»</li>
+          <li>Коуч миллионеров, наставник предпринимателей и собственников бизнеса</li>
+          <li>Среди результатов клиентов: рост доходов в 2–12 раз, привлечение инвестиций, открытие заводов и строительство экопоселений</li>
+        </ul>
+        <div class="host-hl">
+          <div><b>2016</b><span>впервые применив технику четырёх шагов, создала 100 000 долларов за год на покупку квартиры</span></div>
+          <div><b>Мама</b><span>второй целью в практике четырёх шагов стало материнство. После 9 лет с диагнозом «бесплодие» стала мамой</span></div>
+          <div><b>Свобода</b><span>достигла финансовой свободы и путешествует по миру</span></div>
         </div>
       </div>
     </div>
