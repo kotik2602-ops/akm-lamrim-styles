@@ -561,6 +561,18 @@ p,li{font-size:16.5px}
 .facts div{background:linear-gradient(135deg,#1d5a44,#0f3b2c)!important;border:1px solid rgba(243,217,143,.55)!important;box-shadow:0 0 0 4px rgba(227,176,75,.12),0 16px 34px -18px rgba(15,59,44,.7),0 0 30px -6px rgba(227,190,90,.6)!important}
 .facts b{background:linear-gradient(100deg,#e0ae45,#f7e3a6 50%,#e3b04b);-webkit-background-clip:text;background-clip:text;color:transparent!important;font-weight:800!important}
 .facts span{color:#e9e2cf!important}
+
+.emo{display:inline-block;filter:grayscale(1) sepia(1) saturate(3.2) hue-rotate(-8deg) brightness(1.08) contrast(1.08);font-style:normal}
+.ul.sprout li::before{filter:grayscale(1) sepia(1) saturate(3.2) hue-rotate(-8deg) brightness(1.15) contrast(1.08) drop-shadow(0 0 4px rgba(243,210,120,.5))!important}
+.who strong{color:var(--em);font-weight:700}
+
+.ul.coins li{padding-left:34px}
+.ul.coins li::before{content:"";background:url(img/coin.webp) center/contain no-repeat!important;border-radius:0;width:22px;height:22px;top:.12em;filter:drop-shadow(0 2px 4px rgba(150,100,10,.35))}
+
+.lgrid div{background:linear-gradient(135deg,#1d5a44,#0f3b2c)!important;border:1px solid rgba(243,217,143,.55)!important;box-shadow:0 0 0 3px rgba(227,176,75,.12),0 14px 30px -16px rgba(15,59,44,.7),0 0 26px -6px rgba(227,190,90,.55);transition:transform .25s,box-shadow .25s}
+.lgrid div:hover{transform:translateY(-3px);box-shadow:0 0 0 3px rgba(227,176,75,.25),0 18px 34px -16px rgba(15,59,44,.75),0 0 34px -4px rgba(243,210,120,.8)}
+.lgrid b{color:#f3d98f!important}
+.lgrid span{color:#e9e2cf!important}
 </style>
 </head>
 <body>
@@ -677,7 +689,7 @@ p,li{font-size:16.5px}
     </div>
     <div class="btns rv">
       <a class="btn btn-gold" href="https://t.me/KarmaIncomeBot?start=68c029562cbc278f6a0fa838" target="_blank" rel="noopener">Присоединиться к клубу</a>
-      <a class="btn btn-line" href="#gift">🫶 Подарить курс</a>
+      <a class="btn btn-line" href="#gift"><span class="emo">🫶</span> Подарить курс</a>
     </div>
   </div>
 </section>
@@ -713,12 +725,12 @@ p,li{font-size:16.5px}
       <p class="lead rv">Курсы меняются, а вместе с ними и практики. Но вот что есть в клубе всегда:</p>
     </div>
   </div>
-  <div class="alrow rv"><div><div class="alc"><i>🤗</i><div><b>Сообщество, которое поддерживает</b><span>рядом люди с похожими целями: подскажут, подбодрят и искренне порадуются вашим успехам</span></div></div><div class="alc"><i>⭐</i><div><b>«Звездопад щедрости»</b><span>по субботам участники делятся «третьими цветочками» за неделю, и весь клуб радуется им вместе</span></div></div><div class="alc"><i>💎</i><div><b>«Алмазы» и «Огранка»</b><span>после занятий делимся инсайтами, а потом вместе закрепляем материал, чтобы он не забылся</span></div></div><div class="alc"><i>☕</i><div><b>Кофе-медитации</b><span>регулярно радуемся своим добрым делам и успехам друг друга, чтобы семена росли быстрее</span></div></div><div class="alc"><i>🤝</i><div><b>Кармические партнёры</b><span>участники объединяются в «шестёрки», помогают друг другу и вместе идут к целям</span></div></div><div class="alc"><i>🌱</i><div><b>Посев самых мощных семян</b><span>вся подписка идёт в Фонд Вечной Мудрости: поддерживая линию передачи Учений, вы сажаете самые сильные семена</span></div></div><div class="alc"><i>🤗</i><div><b>Сообщество, которое поддерживает</b><span>рядом люди с похожими целями: подскажут, подбодрят и искренне порадуются вашим успехам</span></div></div><div class="alc"><i>⭐</i><div><b>«Звездопад щедрости»</b><span>по субботам участники делятся «третьими цветочками» за неделю, и весь клуб радуется им вместе</span></div></div><div class="alc"><i>💎</i><div><b>«Алмазы» и «Огранка»</b><span>после занятий делимся инсайтами, а потом вместе закрепляем материал, чтобы он не забылся</span></div></div><div class="alc"><i>☕</i><div><b>Кофе-медитации</b><span>регулярно радуемся своим добрым делам и успехам друг друга, чтобы семена росли быстрее</span></div></div><div class="alc"><i>🤝</i><div><b>Кармические партнёры</b><span>участники объединяются в «шестёрки», помогают друг другу и вместе идут к целям</span></div></div><div class="alc"><i>🌱</i><div><b>Посев самых мощных семян</b><span>вся подписка идёт в Фонд Вечной Мудрости: поддерживая линию передачи Учений, вы сажаете самые сильные семена</span></div></div></div></div>
+  <div class="alrow rv"><div><div class="alc"><i><span class="emo">🤗</span></i><div><b>Сообщество, которое поддерживает</b><span>рядом люди с похожими целями: подскажут, подбодрят и искренне порадуются вашим успехам</span></div></div><div class="alc"><i><span class="emo">⭐</span></i><div><b>«Звездопад щедрости»</b><span>по субботам участники делятся «третьими цветочками» за неделю, и весь клуб радуется им вместе</span></div></div><div class="alc"><i><span class="emo">💎</span></i><div><b>«Алмазы» и «Огранка»</b><span>после занятий делимся инсайтами, а потом вместе закрепляем материал, чтобы он не забылся</span></div></div><div class="alc"><i><span class="emo">☕</span></i><div><b>Кофе-медитации</b><span>регулярно радуемся своим добрым делам и успехам друг друга, чтобы семена росли быстрее</span></div></div><div class="alc"><i><span class="emo">🤝</span></i><div><b>Кармические партнёры</b><span>участники объединяются в «шестёрки», помогают друг другу и вместе идут к целям</span></div></div><div class="alc"><i><span class="emo">🌱</span></i><div><b>Посев самых мощных семян</b><span>вся подписка идёт в Фонд Вечной Мудрости: поддерживая линию передачи Учений, вы сажаете самые сильные семена</span></div></div><div class="alc"><i><span class="emo">🤗</span></i><div><b>Сообщество, которое поддерживает</b><span>рядом люди с похожими целями: подскажут, подбодрят и искренне порадуются вашим успехам</span></div></div><div class="alc"><i><span class="emo">⭐</span></i><div><b>«Звездопад щедрости»</b><span>по субботам участники делятся «третьими цветочками» за неделю, и весь клуб радуется им вместе</span></div></div><div class="alc"><i><span class="emo">💎</span></i><div><b>«Алмазы» и «Огранка»</b><span>после занятий делимся инсайтами, а потом вместе закрепляем материал, чтобы он не забылся</span></div></div><div class="alc"><i><span class="emo">☕</span></i><div><b>Кофе-медитации</b><span>регулярно радуемся своим добрым делам и успехам друг друга, чтобы семена росли быстрее</span></div></div><div class="alc"><i><span class="emo">🤝</span></i><div><b>Кармические партнёры</b><span>участники объединяются в «шестёрки», помогают друг другу и вместе идут к целям</span></div></div><div class="alc"><i><span class="emo">🌱</span></i><div><b>Посев самых мощных семян</b><span>вся подписка идёт в Фонд Вечной Мудрости: поддерживая линию передачи Учений, вы сажаете самые сильные семена</span></div></div></div></div>
   <div class="wrap">
     <div class="example rv">
       <div class="ex-head"><span class="ex-tag">Пример</span><b>Практики на курсе «100% карма закрытия долгов 2.0», осень 2026</b></div>
       <p class="ex-sub">Каждый день их вели опытные участники клуба, которые помогают как волонтёры:</p>
-      <div class="chips"><span class="chip" title="мягкая утренняя практика по работе с темой денег — 20, 40 или 60 минут"><i>🧘‍♀️</i>Йога для закрытия долгов</span><span class="chip" title="очищение негативных семян и посев причин для финансовой свободы"><i>🌬️</i>Тонглен</span><span class="chip" title="очищение семян финансовых задержек и нарушенных обещаний"><i>🕯️</i>«4 силы»</span><span class="chip" title="утро пятницы — внимание к тому, что уже есть в жизни"><i>🙏</i>Медитация благодарности</span><span class="chip" title="вечерний тёплый круг: одна из них впервые прошла под живую музыку рояля"><i>☕</i>Кофе-медитации</span><span class="chip" title="тренер курса разбирала реальные ситуации участников"><i>💎</i>Карма-разборы</span></div>
+      <div class="chips"><span class="chip" title="мягкая утренняя практика по работе с темой денег — 20, 40 или 60 минут"><i><span class="emo">🧘‍♀️</span></i>Йога для закрытия долгов</span><span class="chip" title="очищение негативных семян и посев причин для финансовой свободы"><i><span class="emo">🌬️</span></i>Тонглен</span><span class="chip" title="очищение семян финансовых задержек и нарушенных обещаний"><i><span class="emo">🕯️</span></i>«4 силы»</span><span class="chip" title="утро пятницы — внимание к тому, что уже есть в жизни"><i><span class="emo">🙏</span></i>Медитация благодарности</span><span class="chip" title="вечерний тёплый круг: одна из них впервые прошла под живую музыку рояля"><i><span class="emo">☕</span></i>Кофе-медитации</span><span class="chip" title="тренер курса разбирала реальные ситуации участников"><i><span class="emo">💎</span></i>Карма-разборы</span></div>
     </div>
   </div>
 </section>
@@ -735,8 +747,8 @@ p,li{font-size:16.5px}
     </div>
     <div class="stars rv">
       <div class="st-h">По субботам в клубе <b>«Звездопад щедрости»</b>: участники делятся своими «третьими цветочками» за неделю. Вот несколько из них:</div>
-      <div class="mq"><div><span>⭐ Айгуль закрыла микрозайм</span><span>⭐ Виктория досрочно закрыла один из кредитов</span><span>⭐ Татьяна закрыла 2 рассрочки</span><span>⭐ Вера закрыла долг 50 000</span><span>⭐ Олеся: дети закрыли кредиты на 250 000 рублей</span><span>⭐ Анастасия досрочно погасила 22 000 рублей по кредиту и пополнила подушку</span><span>⭐ Лона полностью оплатила долг</span><span>⭐ Бакыт закрыл два долга и оплатил кредит заранее</span><span>⭐ Айгуль закрыла микрозайм</span><span>⭐ Виктория досрочно закрыла один из кредитов</span><span>⭐ Татьяна закрыла 2 рассрочки</span><span>⭐ Вера закрыла долг 50 000</span><span>⭐ Олеся: дети закрыли кредиты на 250 000 рублей</span><span>⭐ Анастасия досрочно погасила 22 000 рублей по кредиту и пополнила подушку</span><span>⭐ Лона полностью оплатила долг</span><span>⭐ Бакыт закрыл два долга и оплатил кредит заранее</span></div></div>
-      <div class="mq rev"><div><span>⭐ Ирина внесла 5 350 рублей на досрочное погашение ипотеки</span><span>⭐ Татьяна достигла цели по увеличению личного дохода</span><span>⭐ Ольга получила двух новых клиентов</span><span>⭐ Алена: все счета оплачены вовремя, появилось спокойствие</span><span>⭐ Светлана перевела в фонд — и тут же пришла оплата от пациентов</span><span>⭐ Анастасия получила предложение по работе</span><span>⭐ Татьяна получила доход, который задерживался</span><span>⭐ Эльмира чуть раньше оплатила ипотеку</span><span>⭐ Олена бросила курить и стала больше радоваться жизни</span><span>⭐ Ирина внесла 5 350 рублей на досрочное погашение ипотеки</span><span>⭐ Татьяна достигла цели по увеличению личного дохода</span><span>⭐ Ольга получила двух новых клиентов</span><span>⭐ Алена: все счета оплачены вовремя, появилось спокойствие</span><span>⭐ Светлана перевела в фонд — и тут же пришла оплата от пациентов</span><span>⭐ Анастасия получила предложение по работе</span><span>⭐ Татьяна получила доход, который задерживался</span><span>⭐ Эльмира чуть раньше оплатила ипотеку</span><span>⭐ Олена бросила курить и стала больше радоваться жизни</span></div></div>
+      <div class="mq"><div><span><span class="emo">⭐</span> Айгуль закрыла микрозайм</span><span><span class="emo">⭐</span> Виктория досрочно закрыла один из кредитов</span><span><span class="emo">⭐</span> Татьяна закрыла 2 рассрочки</span><span><span class="emo">⭐</span> Вера закрыла долг 50 000</span><span><span class="emo">⭐</span> Олеся: дети закрыли кредиты на 250 000 рублей</span><span><span class="emo">⭐</span> Анастасия досрочно погасила 22 000 рублей по кредиту и пополнила подушку</span><span><span class="emo">⭐</span> Лона полностью оплатила долг</span><span><span class="emo">⭐</span> Бакыт закрыл два долга и оплатил кредит заранее</span><span><span class="emo">⭐</span> Айгуль закрыла микрозайм</span><span><span class="emo">⭐</span> Виктория досрочно закрыла один из кредитов</span><span><span class="emo">⭐</span> Татьяна закрыла 2 рассрочки</span><span><span class="emo">⭐</span> Вера закрыла долг 50 000</span><span><span class="emo">⭐</span> Олеся: дети закрыли кредиты на 250 000 рублей</span><span><span class="emo">⭐</span> Анастасия досрочно погасила 22 000 рублей по кредиту и пополнила подушку</span><span><span class="emo">⭐</span> Лона полностью оплатила долг</span><span><span class="emo">⭐</span> Бакыт закрыл два долга и оплатил кредит заранее</span></div></div>
+      <div class="mq rev"><div><span><span class="emo">⭐</span> Ирина внесла 5 350 рублей на досрочное погашение ипотеки</span><span><span class="emo">⭐</span> Татьяна достигла цели по увеличению личного дохода</span><span><span class="emo">⭐</span> Ольга получила двух новых клиентов</span><span><span class="emo">⭐</span> Алена: все счета оплачены вовремя, появилось спокойствие</span><span><span class="emo">⭐</span> Светлана перевела в фонд — и тут же пришла оплата от пациентов</span><span><span class="emo">⭐</span> Анастасия получила предложение по работе</span><span><span class="emo">⭐</span> Татьяна получила доход, который задерживался</span><span><span class="emo">⭐</span> Эльмира чуть раньше оплатила ипотеку</span><span><span class="emo">⭐</span> Олена бросила курить и стала больше радоваться жизни</span><span><span class="emo">⭐</span> Ирина внесла 5 350 рублей на досрочное погашение ипотеки</span><span><span class="emo">⭐</span> Татьяна достигла цели по увеличению личного дохода</span><span><span class="emo">⭐</span> Ольга получила двух новых клиентов</span><span><span class="emo">⭐</span> Алена: все счета оплачены вовремя, появилось спокойствие</span><span><span class="emo">⭐</span> Светлана перевела в фонд — и тут же пришла оплата от пациентов</span><span><span class="emo">⭐</span> Анастасия получила предложение по работе</span><span><span class="emo">⭐</span> Татьяна получила доход, который задерживался</span><span><span class="emo">⭐</span> Эльмира чуть раньше оплатила ипотеку</span><span><span class="emo">⭐</span> Олена бросила курить и стала больше радоваться жизни</span></div></div>
     </div>
     <div class="vrow"><figure class="vcirc rv"><div class="ring"><video src="video/r1.mp4" poster="video/r1.jpg" preload="none" playsinline></video><button aria-label="Смотреть отзыв"></button></div><figcaption><strong>Закрыла два долга — легко. А теперь смотрит загородный дом</strong><b>Елена</b>курс «Финансовый прорыв»</figcaption></figure><figure class="vcirc rv"><div class="ring"><video src="video/r2.mp4" poster="video/r2.jpg" preload="none" playsinline></video><button aria-label="Смотреть отзыв"></button></div><figcaption><strong>Доход начал расти, а мужа повысили</strong><b>Людмила</b>курс «Финансовый прорыв»</figcaption></figure><figure class="vcirc rv"><div class="ring"><video src="video/r3.mp4" poster="video/r3.jpg" preload="none" playsinline></video><button aria-label="Смотреть отзыв"></button></div><figcaption><strong>«Большой прыжок к своим целям» после VIP-разборов</strong><b>Инна</b>курс «Финансовый прорыв»</figcaption></figure><figure class="vcirc rv"><div class="ring"><video src="video/r4.mp4" poster="video/r4.jpg" preload="none" playsinline></video><button aria-label="Смотреть отзыв"></button></div><figcaption><strong>«Это огромный труд»: за кулисами результата</strong><b>Ирина</b>о команде Карма-клуба</figcaption></figure></div>
     <div class="vwide">
@@ -764,9 +776,9 @@ p,li{font-size:16.5px}
       <div class="q">“</div>
       <div>
         <p>Откуда у меня уже есть четверть пассивного дохода? Потому что я поддерживаю Фонд Вечной Мудрости. Это мой кармический партнёр с 2021 года.</p>
-        <p class="who">Максим Джабали, руководитель Академии Классической Мудрости</p>
-        <p>📈 Когда у Максима был ноль пассивного дохода, он начал с выбора кармического партнёра — Фонда Вечной Мудрости. Сегодня его пассивный доход уже покрывает четверть расходов и продолжает расти.</p>
-        <p>➡️ Поддерживая Фонд, вы тоже сможете создавать семена собственного пассивного дохода, поддерживая и сохраняя наследие мудрости, которое будет жить после нас.</p>
+        <p class="who"><strong>Максим Джабали, руководитель Академии Классической Мудрости</strong></p>
+        <p><span class="emo">📈</span> Когда у Максима был ноль пассивного дохода, он начал с выбора кармического партнёра — Фонда Вечной Мудрости. Сегодня его пассивный доход уже покрывает четверть расходов и продолжает расти.</p>
+        <p><span class="emo">➡️</span> Поддерживая Фонд, вы тоже сможете создавать семена собственного пассивного дохода, поддерживая и сохраняя наследие мудрости, которое будет жить после нас.</p>
       </div>
     </div>
   </div>
@@ -787,8 +799,8 @@ p,li{font-size:16.5px}
     <div class="rv d2">
       <img src="img/plan1.webp" alt="Семена прорастают на стопках монет" loading="lazy" width="900" height="900">
       <div class="avail">
-        <h3>🔑 Для участников клуба доступно:</h3>
-        <ul class="ul sprout">
+        <h3><span class="emo">🔑</span> Для участников клуба доступно:</h3>
+        <ul class="ul coins">
           <li>курсы по системе семян с опытными тренерами</li>
           <li>выход из долгов с помощью кармических инструментов</li>
           <li>ежедневные практики и кофе-медитации в группе</li>
@@ -800,7 +812,7 @@ p,li{font-size:16.5px}
   </div>
   <div class="wrap">
     <div class="lib rv">
-      <h3>📚 Библиотека клуба — сразу после вступления</h3>
+      <h3><span class="emo">📚</span> Библиотека клуба — сразу после вступления</h3>
       <div class="lgrid">
         <div><b>«100% карма закрытия долгов»</b><span>два потока курса: занятия и карма-разборы с тренером Ириной Бежевец</span></div>
         <div><b>«Финансовый прорыв через кармический менеджмент»</b><span>9 занятий с карма-коучами Аллой Горячевой и Еленой Персидской</span></div>
@@ -831,10 +843,10 @@ p,li{font-size:16.5px}
     </div>
 
     <div class="flow rv">
-      <div><i>🌱</i><b>Ваши взносы</b><span>подписка в клубе и пожертвования студентов и друзей Академии</span></div>
-      <div><i>🏦</i><b>Капитал фонда</b><span>не тратится никогда — инвестируется и растёт</span></div>
-      <div><i>🌳</i><b>Пассивный доход</b><span>сейчас капитал приносит около 8% годовых</span></div>
-      <div><i>📚</i><b>Мудрость для всех</b><span>доход идёт на курсы ACI, мероприятия и поддержку студентов</span></div>
+      <div><i><span class="emo">🌱</span></i><b>Ваши взносы</b><span>подписка в клубе и пожертвования студентов и друзей Академии</span></div>
+      <div><i><span class="emo">🏦</span></i><b>Капитал фонда</b><span>не тратится никогда — инвестируется и растёт</span></div>
+      <div><i><span class="emo">🌳</span></i><b>Пассивный доход</b><span>сейчас капитал приносит около 8% годовых</span></div>
+      <div><i><span class="emo">📚</span></i><b>Мудрость для всех</b><span>доход идёт на курсы ACI, мероприятия и поддержку студентов</span></div>
     </div>
 
     <div class="goal31 rv">
@@ -861,7 +873,7 @@ p,li{font-size:16.5px}
     <div class="sgrid">
       <div class="scard rv"><div class="n">100%</div><h3>взносов — в Фонд</h3><p>Каждый месяц ваша подписка пополняет эндаумент-фонд Академии Классической Мудрости. Организаторы клуба ничего из фонда не получают, наоборот, сами вкладывают в него деньги и время.</p></div>
       <div class="scard rv d1"><div class="n">∞</div><h3>работает вечно</h3><p>Обычное пожертвование тратится в том же году. Взнос в фонд становится частью капитала, который не расходуется: он приносит доход каждый год, и через десять лет, и через сто.</p></div>
-      <div class="scard rv d2"><div class="n">🪷</div><h3>самый мощный партнёр</h3><p>Вы берёте в кармические партнёры линию передачи Учений — наследие Геше Майкла Роуча, Питера и Марии Мёртл. Благодаря вам курсы ACI будут доступны людям и через сотни лет.</p></div>
+      <div class="scard rv d2"><div class="n"><span class="emo">🪷</span></div><h3>самый мощный партнёр</h3><p>Вы берёте в кармические партнёры линию передачи Учений — наследие Геше Майкла Роуча, Питера и Марии Мёртл. Благодаря вам курсы ACI будут доступны людям и через сотни лет.</p></div>
     </div>
     <p class="why rv">Почему это <span class="gold-t">супер-семя</span> для пассивного дохода? Вы помогаете Академии создать постоянный источник дохода, который не иссякнет. А по закону кармы получаете то же самое: устойчивый денежный поток, который работает на вас.</p>
     <div class="karma">
@@ -876,11 +888,11 @@ p,li{font-size:16.5px}
         </ol>
       </div>
       <div class="seeds rv d1">
-        <div><i>🌊</i>Семена устойчивого финансового потока и пассивного дохода</div>
-        <div><i>📚</i>Семена доступа к глубоким Учениям — в этой жизни и дальше</div>
-        <div><i>🪷</i>Мудрые наставники в вашей жизни</div>
-        <div><i>♾️</i>Причины для пробуждения и счастья — своего и других</div>
-        <div><i>🏔️</i>Вы становитесь частью наследия Геше Майкла Роуча, Питера и Марии Мёртл</div>
+        <div><i><span class="emo">🌊</span></i>Семена устойчивого финансового потока и пассивного дохода</div>
+        <div><i><span class="emo">📚</span></i>Семена доступа к глубоким Учениям — в этой жизни и дальше</div>
+        <div><i><span class="emo">🪷</span></i>Мудрые наставники в вашей жизни</div>
+        <div><i><span class="emo">♾️</span></i>Причины для пробуждения и счастья — своего и других</div>
+        <div><i><span class="emo">🏔️</span></i>Вы становитесь частью наследия Геше Майкла Роуча, Питера и Марии Мёртл</div>
       </div>
     </div>
 
@@ -924,7 +936,7 @@ p,li{font-size:16.5px}
         </ul>
         <div class="goal"><b>Кому подходит:</b> чтобы начать путь к пассивному доходу с любой точки.</div>
         <div class="price">9,90 € <small>/ мес</small></div>
-        <div class="tofund">🌱 вся подписка — в Фонд Вечной Мудрости</div>
+        <div class="tofund"><span class="emo">🌱</span> вся подписка — в Фонд Вечной Мудрости</div>
         <a class="btn btn-em" href="https://t.me/KarmaIncomeBot?start=68c029562cbc278f6a0fa838" target="_blank" rel="noopener">Оформить подписку</a>
       </div>
       <div class="plan vip rv d1">
@@ -939,7 +951,7 @@ p,li{font-size:16.5px}
         </ul>
         <div class="goal"><b>Кому подходит:</b> тем, кто хочет проходить каждую тему глубже и взять от обучения максимум.</div>
         <div class="price">49,90 € <small>/ мес</small></div>
-        <div class="tofund">🌱 вся подписка — в Фонд Вечной Мудрости</div>
+        <div class="tofund"><span class="emo">🌱</span> вся подписка — в Фонд Вечной Мудрости</div>
         <a class="btn btn-gold" href="https://t.me/KarmaIncomeBot?start=68c029562cbc278f6a0fa838" target="_blank" rel="noopener">Оформить подписку</a>
       </div>
     </div>
