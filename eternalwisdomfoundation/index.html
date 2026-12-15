@@ -226,6 +226,8 @@ b,strong{font-weight:800}
 .club-ctas{display:flex;flex-wrap:wrap;gap:12px}
 @media (max-width:900px){.club{grid-template-columns:1fr}}
 @media (max-width:640px){.club-ctas .btn{width:100%}.club-plans small{display:block}.club-plans b{white-space:nowrap}}
+.pay-note{max-width:52rem;margin:18px auto 0;text-align:center;font-size:14px;line-height:1.55;color:var(--text-dm)}
+.pay-note a{text-decoration:underline;color:inherit}
 /* marquee */
 .ticker{position:relative;z-index:3;overflow:hidden;border-block:1px solid rgba(243,217,145,.25);background:rgba(12,22,32,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .ticker-in{display:flex;width:max-content;animation:tick 48s linear infinite}
@@ -971,13 +973,13 @@ b,strong{font-weight:800}
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 013-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 01-3 3H3"/></svg></span>
             <h3>Ежемесячная подписка</h3>
             <p>Удобная для вас сумма каждый месяц. Регулярность позволяет фонду расти предсказуемо.</p>
-            <a class="btn btn-gold" href="pay/">Оформить подписку <span class="ar">→</span></a>
+            <a class="btn btn-gold only-intl" href="https://secure.wayforpay.com/button/b8884e068ac17">Оформить подписку <span class="ar">→</span></a><a class="btn btn-gold only-ru" href="https://lp.acirussian.com/few">Оформить подписку <span class="ar">→</span></a>
           </div>
           <div class="way reveal">
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4l-5.2 2.7 1-5.8L3.5 9.2l5.9-.9z"/></svg></span>
             <h3>Разовый вклад</h3>
             <p>В честь дня рождения, важного события или просто от сердца. Любая сумма работает вечно.</p>
-            <a class="btn btn-dark" href="pay/">Сделать вклад <span class="ar">→</span></a>
+            <a class="btn btn-dark only-intl" href="https://secure.wayforpay.com/button/b9114532522c3">Сделать вклад <span class="ar">→</span></a><a class="btn btn-dark only-ru" href="https://lp.acirussian.com/few">Сделать вклад <span class="ar">→</span></a>
           </div>
           <div class="way reveal">
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></span>
@@ -986,6 +988,8 @@ b,strong{font-weight:800}
             <button class="btn btn-line-d" type="button" id="shareBtn">Поделиться</button>
           </div>
         </div>
+        <p class="pay-note only-intl">Оплата через WayForPay картой Visa/MasterCard любой страны, сумму вы указываете сами. Изменить сумму или отменить подписку можно в <a href="https://m.wayforpay.com/uk/account/site/login" target="_blank" rel="noopener">личном кабинете WayForPay</a> по номеру телефона и коду из СМС. Если платёж не проходит — <a href="https://docs.google.com/document/d/18MepVzeRDTIhQDS0ttHM_ffBAi2Wq6Sc/edit?usp=sharing" target="_blank" rel="noopener">инструкция</a>.</p>
+        <p class="pay-note only-ru">Оплата в рублях картой российского или белорусского банка. На странице оплаты выберите сумму плюсами и минусами в обеих строках.</p>
         <div class="uses-row">
           <figure class="photo reveal"><img src="img/hall.jpg" alt="Студенты Академии на живом мероприятии" loading="lazy"><figcaption>На что пойдёт доход фонда — курсы, мероприятия, студенты</figcaption></figure>
           <div class="card card-k reveal" style="display:flex;flex-direction:column;gap:14px;justify-content:center">
@@ -1102,7 +1106,7 @@ b,strong{font-weight:800}
       <h2>Постройте то, что <span class="grad">будет жить веками</span></h2>
       <p class="big" style="color:var(--text-lm);max-width:40rem">Гарвард тоже когда-то начался с одного завещания и полки книг. Фонд Вечной Мудрости начинается с вас.</p>
       <div class="ctas">
-        <a class="btn btn-gold" href="pay/">Вложиться в вечность <span class="ar">→</span></a>
+        <a class="btn btn-gold" href="#support">Вложиться в вечность <span class="ar">→</span></a>
         <a class="btn btn-ghost" href="https://t.me/+K4X97_PJIPwwY2Zi">Канал фонда</a>
       </div>
     </div>
