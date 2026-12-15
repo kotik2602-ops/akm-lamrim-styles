@@ -243,6 +243,21 @@ body.alt .pay-b{display:inline-flex!important}
 .steps li span{font-size:15px;color:var(--text-lm)}
 
 /* prize */
+
+.newprize{display:inline-flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;border-radius:999px;background:linear-gradient(90deg,#ddae35,#f3d991);color:#2a1519;font-weight:800;font-size:15px;text-decoration:none;box-shadow:0 10px 30px -10px rgba(221,174,53,.7);transition:transform .2s ease}
+.newprize:hover{transform:translateY(-2px)}
+.newprize b{background:#2a1519;color:#f3d991;border-radius:999px;padding:5px 12px;font-size:13px;letter-spacing:.04em;white-space:nowrap}
+.prizes2{display:grid;gap:16px}
+.iph{position:relative;border-radius:var(--r-card);overflow:hidden;min-height:340px;background:radial-gradient(ellipse at 65% 60%,#6a2f39 0%,#2a1519 60%,#1a1012 100%);display:flex;align-items:flex-end}
+.iph img{position:absolute;right:-4%;bottom:0;height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 100%);mask-image:linear-gradient(to bottom,#000 70%,transparent 100%)}
+.iph-t{position:relative;z-index:1;display:grid;gap:8px;padding:clamp(22px,3vw,34px);max-width:58%}
+.iph .t1{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#f3d991}
+.iph .t2{font-family:var(--display);font-weight:800;font-size:clamp(30px,3.4vw,46px);line-height:1;color:#f7efe6;letter-spacing:-.02em}
+.iph .t3{font-family:var(--hand);font-weight:700;font-size:28px;line-height:1;color:#e8b9a8}
+.plist{display:grid;gap:10px;padding-left:1.1em}
+.plist li{line-height:1.5}
+@media (max-width:640px){.newprize{font-size:14px;flex-wrap:wrap;border-radius:22px}.iph-t{max-width:62%}.iph img{right:-18%}}
+
 .prize{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px;align-items:stretch}
 .ticket{position:relative;border-radius:var(--r-card);padding:clamp(28px,3.4vw,44px);background:linear-gradient(135deg,#f8e6b4 0%,#f3cfc0 55%,#e8b9a8 100%);color:var(--burg);overflow:hidden;display:grid;align-content:center;gap:14px;min-height:340px}
 .ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:var(--cream)}
@@ -319,7 +334,7 @@ body.alt .pay-b{display:inline-flex!important}
       <a href="#why">Warum</a>
       <a href="#lots">Lose</a>
       <a href="#how">Teilnahme</a>
-      <a href="#prize">Hauptpreis</a>
+      <a href="#prize">Hauptpreise</a>
       <a href="#faq">Fragen</a>
     </nav>
     <div class="langs" aria-label="Sprache der Seite"><a href="/lamrim1/lots/" hreflang="ru">RU</a><a href="/lamrim1/lots/ua/" hreflang="uk">UA</a><a href="/lamrim1/lots/en/" hreflang="en">EN</a><a class="on" href="/lamrim1/lots/de/" hreflang="de" aria-current="page">DE</a></div>
@@ -334,6 +349,7 @@ body.alt .pay-b{display:inline-flex!important}
   <div class="hero-in">
     <div class="hero-text">
       <span class="with"><i></i>Spendenaktion</span>
+      <a class="newprize" href="#prize"><b>🎁 Neuer Preis</b>iPhone&nbsp;13 von&nbsp;Peter Mörtl <span class="ar">→</span></a>
       <h1>Lose zur Unterstützung des <span class="grad">Lamrim</span></h1>
       <p class="hand">jede Spende ist ein Samen für die Belehrungen</p>
       <p class="lead">Helfen Sie uns, die Belehrungen „Meditation&nbsp;Pro“ mit Peter und Maria Mörtl zu organisieren&nbsp;– die ersten Belehrungen des neuen Lamrim-Zyklus. Leisten Sie einen Beitrag, wählen Sie ein Los und nehmen Sie an der Verlosung besonderer Geschenke der Lehrer teil.</p>
@@ -423,7 +439,7 @@ body.alt .pay-b{display:inline-flex!important}
       <li><b>Ergebnis erfahren</b><span>Die Gewinner geben wir live bei den Belehrungen in Wien bekannt und veröffentlichen sie in unseren Kanälen.</span></li>
     </ol>
     <div class="callout-box">
-      <p class="callout">Alle Los-Teilnehmer nehmen automatisch an der Verlosung des <span class="grad">Hauptpreises</span> teil&nbsp;– wenn wir gemeinsam 5.000&nbsp;€ sammeln.</p>
+      <p class="callout">Alle Los-Teilnehmer nehmen automatisch an der Verlosung der <span class="grad">Hauptpreise</span> teil&nbsp;– wenn wir gemeinsam 5.000&nbsp;€ sammeln.</p>
     </div>
   </div>
 </section>
@@ -434,18 +450,19 @@ body.alt .pay-b{display:inline-flex!important}
 <section class="mega cream sec" id="prize">
   <div class="wrap">
     <div class="prize">
-      <div class="ticket">
+      <div class="prizes2"><div class="ticket">
         <span class="perf"></span><span class="shine"></span>
         <span class="t1">Hauptpreis</span>
         <span class="t2">Ein Ticket für die nächsten Lamrim-Belehrungen</span>
         <span class="t3">mit Peter und Maria Mörtl</span>
       </div>
+        <div class="iph"><img src="../img/peter-iphone.webp" alt="Peter Mörtl mit seinem iPhone 13" loading="lazy"><div class="iph-t"><span class="t1">Neuer Preis</span><span class="t2">iPhone&nbsp;13</span><span class="t3">von Peter Mörtl</span></div></div></div>
       <div class="card card-w prose">
         <p class="eyebrow">Wenn wir das Ziel erreichen</p>
-        <h2 style="font-size:clamp(26px,3vw,42px)">5.000&nbsp;€ sammeln&nbsp;– und ein <span class="grad">Ticket</span> verlosen</h2>
-        <p>Erreicht die Gesamtsumme 5.000&nbsp;€, verlosen wir unter allen Los-Teilnehmern ein Ticket für die nächsten Belehrungen des Lamrim-Zyklus.</p>
-        <p>Jedes Ihrer Tickets in den Los-Verlosungen ist zugleich eine Chance auf den Hauptpreis.</p>
-        <div class="ctas"><a class="btn btn-dark" href="#lots">Mitmachen <span class="ar">→</span></a></div>
+        <h2 style="font-size:clamp(26px,3vw,42px)">5.000&nbsp;€ sammeln&nbsp;– und <span class="grad">zwei Hauptpreise</span> verlosen</h2>
+        <p>Erreicht die Gesamtsumme 5.000&nbsp;€, verlosen wir:</p><ul class="plist"><li><b>Ein Ticket für die nächsten Lamrim-Belehrungen</b>&nbsp;– unter allen Los-Teilnehmern.</li><li><b>Das iPhone&nbsp;13 von Peter Mörtl</b>&nbsp;– unter allen, die einen beliebigen Beitrag geleistet haben: ein Ticket für ein beliebiges Los oder eine freie Spende „Einfach unterstützen“. Wer die Belehrungen bereits unterstützt hat, ist ebenfalls dabei.</li></ul>
+        <p>Jeder Ihrer Beiträge ist eine Chance auf die Hauptpreise.</p>
+        <div class="ctas"><a class="btn btn-dark" href="#lots">Mitmachen <span class="ar">→</span></a><a class="btn btn-rose" href="#donate">Einfach unterstützen <span class="ar">♥</span></a></div>
       </div>
     </div>
   </div>
@@ -458,8 +475,9 @@ body.alt .pay-b{display:inline-flex!important}
   <div class="wrap donate">
     <div class="prose">
       <p class="eyebrow">Einfach unterstützen</p>
-      <h2>Ohne Teilnahme an der Verlosung</h2>
+      <h2>Jeder Betrag&nbsp;– und Sie nehmen an der iPhone-Verlosung teil</h2>
       <p>Sie brauchen kein Los, möchten aber helfen, dass die Belehrungen stattfinden? Dann spenden Sie einen beliebigen Betrag.</p>
+        <p>Wenn wir gemeinsam 5.000&nbsp;€ sammeln, nimmt jeder, der einen Beitrag geleistet hat, an der Verlosung des iPhone&nbsp;13 von Peter Mörtl teil.</p>
     </div>
     <div class="ctas">
       <a class="btn btn-gold pay-a" href="https://secure.wayforpay.com/button/bcdf408c7a941" target="_blank" rel="noopener">Spenden <span class="ar">♥</span></a>
@@ -480,8 +498,8 @@ body.alt .pay-b{display:inline-flex!important}
       <details><summary>Wie erhöhe ich meine Chancen?</summary><div class="ans"><p>Jeder Beitrag zu einem Los ist ein Ticket. Drei Beiträge à 5&nbsp;€ für die Erde aus Dragonshead ergeben zum Beispiel drei Tickets. Sie können bei mehreren Losen mitmachen.</p></div></details>
       <details><summary>Wann und wie findet die Verlosung statt?</summary><div class="ans"><p>Live bei den Belehrungen in Wien, 19.–21. Dezember. Die Gewinner geben wir auf der Bühne bekannt und veröffentlichen sie danach in unseren Kanälen.</p></div></details>
       <details><summary>Muss ich bei den Belehrungen dabei sein?</summary><div class="ans"><p>Nein. Sie können aus jedem Land und online teilnehmen. Wenn Sie gewinnen, melden wir uns und vereinbaren, wie Sie das Los erhalten.</p></div></details>
-      <details><summary>Was passiert, wenn das Ziel von 5.000&nbsp;€ nicht erreicht wird?</summary><div class="ans"><p>Alle sechs Lose werden trotzdem verlost, und die Mittel fließen in die Belehrungen. Der Hauptpreis&nbsp;– ein Ticket für den nächsten Lamrim&nbsp;– wird nur verlost, wenn das Ziel erreicht ist.</p></div></details>
-      <details><summary>Kann ich auch ohne Verlosung unterstützen?</summary><div class="ans"><p>Natürlich. Nutzen Sie den Button „<a href="#donate" style="color:var(--gold-l);text-decoration:underline">Spenden</a>“.</p></div></details>
+      <details><summary>Was passiert, wenn das Ziel von 5.000&nbsp;€ nicht erreicht wird?</summary><div class="ans"><p>Alle sechs Lose werden trotzdem verlost, und die Mittel fließen in die Belehrungen. Die Hauptpreise&nbsp;– ein Ticket für den nächsten Lamrim und das iPhone&nbsp;13 von Peter Mörtl&nbsp;– werden nur verlost, wenn das Ziel erreicht ist.</p></div></details>
+      <details><summary>Wer nimmt an der iPhone-Verlosung teil?</summary><div class="ans"><p>Alle, die einen beliebigen Beitrag geleistet haben: ein Ticket für ein beliebiges Los oder eine freie Spende über den Button „<a href="#donate" style="color:var(--gold-l);text-decoration:underline">Spenden</a>“. Wer die Belehrungen bereits unterstützt hat, ist ebenfalls dabei. Das iPhone&nbsp;13 von Peter Mörtl wird verlost, wenn die Gesamtsumme 5.000&nbsp;€ erreicht.</p></div></details>
     </div></div>
   </div>
 </section>
