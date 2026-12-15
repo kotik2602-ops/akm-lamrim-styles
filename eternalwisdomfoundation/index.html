@@ -210,6 +210,22 @@ b,strong{font-weight:800}
 .fstats b{font-family:var(--display);font-weight:700;font-size:clamp(22px,3vw,40px);letter-spacing:-.03em;color:var(--gold-l);white-space:nowrap}
 .fstats span{font-size:clamp(12px,1.1vw,15px);font-weight:600;color:var(--text-lm)}
 @media (max-width:640px){.fstats-in{grid-template-columns:1fr;gap:0}.fstats-in div{border-left:0;border-top:1px solid rgba(221,174,53,.25);padding:16px 0;gap:4px}.fstats-in div:first-child{border-top:0;padding-top:0}.fstats-in div:last-child{padding-bottom:0}.fstats b{font-size:28px}}
+/* karma club */
+.club{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:16px;align-items:stretch}
+.club-get{display:flex;flex-direction:column;gap:10px;justify-content:center}
+.club-side{display:flex;flex-direction:column;gap:14px;justify-content:center}
+.club-fact{border-radius:24px;padding:22px 24px;background:var(--white);box-shadow:0 24px 50px -40px rgba(31,64,88,.45);display:grid;gap:6px}
+.club-fact b{font-family:var(--display);font-weight:800;font-size:clamp(30px,3.4vw,46px);letter-spacing:-.04em;line-height:1;background:linear-gradient(100deg,var(--gold) 0%,var(--deep) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.club-fact span{font-size:15px;font-weight:600;color:var(--text-dm,#4a5560);line-height:1.45}
+.club-plans{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.club-plans div{border-radius:20px;padding:16px 18px;background:rgba(255,255,255,.6);border:1px solid var(--line-d);display:grid;gap:4px}
+.club-plans span{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--deep)}
+.club-plans b{font-family:var(--display);font-weight:700;font-size:clamp(20px,2vw,26px);color:var(--text-d)}
+.club-plans small{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--text-dm,#5a6570)}
+.club-note{font-size:15px;font-weight:600;line-height:1.5;color:var(--text-dm,#4a5560);margin:0}
+.club-ctas{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:900px){.club{grid-template-columns:1fr}}
+@media (max-width:640px){.club-ctas .btn{width:100%}.club-plans small{display:block}.club-plans b{white-space:nowrap}}
 /* marquee */
 .ticker{position:relative;z-index:3;overflow:hidden;border-block:1px solid rgba(243,217,145,.25);background:rgba(12,22,32,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .ticker-in{display:flex;width:max-content;animation:tick 48s linear infinite}
@@ -1014,6 +1030,48 @@ b,strong{font-weight:800}
       </div>
     </div>
   </section>
+
+  <!-- 09b karma club -->
+  <div class="mega-wrap">
+    <section class="mega cream sec" id="club">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Карма-клуб пассивного дохода</span>
+            <h2>Растите свой доход — <span class="grad">и фонд вместе с ним</span></h2>
+          </div>
+          <p>Карма-клуб — проект Академии, где мы с помощью знаний о карме и пустоте меняем свою финансовую реальность. Вся подписка клуба идёт в Фонд Вечной Мудрости.</p>
+        </div>
+        <div class="club">
+          <div class="card card-k reveal club-get">
+            <span class="eyebrow">Что вы получаете в клубе</span>
+            <ul class="dots">
+              <li>Эфиры и практики по системе семян, разборы денежной кармы</li>
+              <li>Курсы клуба — сейчас это «7 тонкостей кофе-медитации»</li>
+              <li>Кофе-медитации, практики щедрости и «Звездопад щедрости» по субботам</li>
+              <li>Кармических партнёров: участники объединяются в «шестёрки» и вместе идут к целям</li>
+              <li>Сообщество, которое поддержит, подскажет и порадуется вашим успехам</li>
+            </ul>
+          </div>
+          <div class="club-side">
+            <div class="club-fact reveal">
+              <b>22 520 $</b>
+              <span>внесли в фонд участники Карма-клуба с начала 2026 года — больше двух третей всех поступлений</span>
+            </div>
+            <div class="club-plans reveal">
+              <div><span>Базовый</span><b>9,90 €<small> / мес</small></b></div>
+              <div><span>VIP</span><b>49,90 €<small> / мес</small></b></div>
+            </div>
+            <p class="club-note">🌱 Вы сеете семена своего пассивного дохода, поддерживая фонд, который сам живёт на пассивный доход.</p>
+            <div class="club-ctas">
+              <a class="btn btn-gold" href="https://t.me/KarmaIncomeBot?start=68c029562cbc278f6a0fa838" target="_blank" rel="noopener">Вступить в клуб <span class="ar">→</span></a>
+              <a class="btn btn-line-d" href="../karmaclub/">Подробнее о клубе</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
 
   <!-- 10 faq -->
   <section class="sec dark" id="faq" style="padding-top:0">
