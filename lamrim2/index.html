@@ -855,6 +855,18 @@ body{font-weight:500}
 .l2-badge{position:relative;z-index:2;display:inline-flex;align-items:center;gap:10px;padding:9px 16px;border-radius:999px;background:rgba(221,174,53,.16);border:1px solid rgba(243,217,145,.5);color:var(--gold-l);font-weight:800;font-size:14px;letter-spacing:.02em}
 .l2-badge i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(221,174,53,.7);animation:pulse 1.8s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(221,174,53,0)}100%{box-shadow:0 0 0 0 rgba(221,174,53,0)}}
+.offer{position:relative;z-index:2;max-width:560px;padding:20px 24px 18px;border-radius:24px;background:linear-gradient(135deg,rgba(138,51,64,.92),rgba(58,18,25,.92));border:1.5px solid rgba(243,217,145,.75);box-shadow:0 0 0 0 rgba(221,174,53,.5),0 24px 60px -20px rgba(0,0,0,.7);animation:ofglow 2.6s ease-in-out infinite}
+@keyframes ofglow{50%{box-shadow:0 0 0 6px rgba(221,174,53,.12),0 24px 60px -20px rgba(0,0,0,.7)}}
+.of-top{display:flex;align-items:center;gap:8px;font-weight:800;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l)}
+.of-fire{font-size:18px}
+.of-main{margin-top:8px;font-family:var(--display);font-weight:700;font-size:clamp(19px,1.9vw,24px);line-height:1.25;color:var(--white)}
+.of-main span{background:linear-gradient(100deg,var(--gold-l),var(--gold) 50%,var(--rose));-webkit-background-clip:text;background-clip:text;color:transparent}
+.of-sub{margin-top:6px;font-size:14.5px;color:var(--rose-l);font-weight:600}
+.of-timer{margin-top:14px;display:flex;gap:10px}
+.of-timer div{min-width:62px;padding:8px 6px 6px;border-radius:14px;background:rgba(26,16,18,.55);border:1px solid rgba(243,217,145,.35);text-align:center}
+.of-timer b{display:block;font-family:var(--display);font-size:24px;line-height:1;color:var(--gold-l)}
+.of-timer i{font-style:normal;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-lm)}
+@media (max-width:1100px){.hero .offer{grid-row:6;grid-column:1!important;justify-self:center;margin-top:18px;text-align:center}.offer .of-top,.offer .of-timer{justify-content:center}.hero .series{grid-row:5!important}.hero-photo.l2ph{grid-row:7!important}.hero .ctas{grid-row:8!important}}
 .tar.two{grid-template-columns:repeat(2,1fr);max-width:62rem;margin:0 auto}
 .tc.rec .pre{color:#4a2c2f;}.tc .pre{font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-top:4px;opacity:.8}
 .howbook{max-width:62rem;margin:28px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;list-style:none}
@@ -888,11 +900,16 @@ body{font-weight:500}
     <div class="hero-bg"><img src="/lamrim1/img/rainbow-hd.jpg" width="1400" height="1050" alt="" fetchpriority="high"></div>
     <div class="hero-in">
       <div class="hero-text">
-        <p class="l2-badge"><i aria-hidden="true"></i>Бронирование открыто до&nbsp;23&nbsp;декабря</p>
         <h1 class="pro-name"><span class="grad">Ламрим 2</span></h1>
         <p class="pro"><span class="hand-pill"><span class="hand">следующий шаг на&nbsp;пути<i class="pencil" aria-hidden="true"></i></span></span></p>
         <p class="pro-title">Практики системы семян для&nbsp;ежедневной жизни</p>
         <p class="series">с&nbsp;Питером и&nbsp;Марией Мёртл <i aria-hidden="true">·</i> <span>14–16 мая 2027</span></p>
+        <div class="offer" role="note">
+          <p class="of-top"><span class="of-fire" aria-hidden="true">🔥</span>Только 3 дня · 21–23 декабря</p>
+          <p class="of-main">Самая ранняя цена&nbsp;— <span>только для&nbsp;тех, кто внесёт предоплату 50&nbsp;€ в&nbsp;эти 3&nbsp;дня</span></p>
+          <p class="of-sub">После 23&nbsp;декабря участие будет стоить дороже</p>
+          <div class="of-timer" id="of-timer" aria-label="До конца бронирования"><div><b data-k="d">0</b><i>дн</i></div><div><b data-k="h">00</b><i>час</i></div><div><b data-k="m">00</b><i>мин</i></div><div><b data-k="s">00</b><i>сек</i></div></div>
+        </div>
         <div class="ctas">
           <a class="btn btn-gold" href="#tickets">Забронировать место за&nbsp;50&nbsp;€ <span class="ar" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="https://t.me/ACI_bbot?start=onlayn-registratsiya-lamrim" target="_blank" rel="noopener">Участвовать онлайн бесплатно</a>
@@ -993,6 +1010,14 @@ body{font-weight:500}
   }
 
 })();
+</script>
+<script>
+(function(){var el=document.getElementById('of-timer');if(!el)return;var T=Date.parse('2026-12-23T23:59:59+01:00');
+function p(n){return (n<10?'0':'')+n}
+function tick(){var d=Math.max(0,T-Date.now()),s=Math.floor(d/1000);
+el.querySelector('[data-k=d]').textContent=Math.floor(s/86400);el.querySelector('[data-k=h]').textContent=p(Math.floor(s%86400/3600));el.querySelector('[data-k=m]').textContent=p(Math.floor(s%3600/60));el.querySelector('[data-k=s]').textContent=p(s%60);
+if(d<=0){el.closest('.offer').querySelector('.of-top').lastChild.textContent='Бронирование по ранней цене завершено';clearInterval(iv)}}
+var iv=setInterval(tick,1000);tick();})();
 </script>
 </body>
 </html>
