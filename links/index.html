@@ -17,64 +17,67 @@
 <style>
 :root{
   --wine:#74202f; --wine-d:#5b2831; --gold:#d9ab4f; --gold-d:#b8892f;
-  --ink:#2b2224; --muted:#6f6466; --card:rgba(255,253,249,.86); --line:rgba(116,32,47,.12);
+  --ink:#2b2224; --muted:#6f6466; --card:rgba(255,253,249,.9); --line:rgba(116,32,47,.12);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{
-  font-family:Montserrat,system-ui,sans-serif;color:var(--ink);min-height:100vh;
-  background:#efe8de url(../108000arias/img/mountains.jpg) center top/cover fixed;
-}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);min-height:100vh;
+  background:#cfd3d0 url(img/fog.jpg) center/cover fixed}
+/* видео-фон: горы в тумане */
+.bg{position:fixed;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;pointer-events:none}
 body::before{content:"";position:fixed;inset:0;z-index:-1;
-  background:linear-gradient(180deg,rgba(244,239,232,.55) 0%,rgba(244,239,232,.82) 40%,rgba(244,239,232,.92) 100%)}
-.wrap{max-width:420px;margin:0 auto;padding:34px 16px 40px}
+  background:linear-gradient(180deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.18) 45%,rgba(255,255,255,.30) 100%)}
+.wrap{max-width:600px;margin:0 auto;padding:36px 14px 44px}
 
 /* шапка */
-header{text-align:center;margin-bottom:22px}
-.avatar{width:92px;height:92px;border-radius:50%;background:#fff;border:2px solid var(--gold);
-  box-shadow:0 6px 20px rgba(91,40,49,.18);object-fit:cover}
-h1{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:25px;line-height:1.2;
-  color:var(--wine);margin:14px 0 6px}
-.tag{font-weight:300;font-size:13.5px;line-height:1.45;color:var(--muted)}
-.social{display:flex;justify-content:center;gap:10px;margin-top:16px}
-.social a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
-  background:var(--card);border:1px solid var(--line);color:var(--wine);transition:.2s}
+header{text-align:center;margin-bottom:24px}
+.avatar{width:104px;height:104px;border-radius:50%;background:#fff;border:2px solid var(--gold);
+  box-shadow:0 6px 24px rgba(0,0,0,.18);object-fit:cover}
+h1{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:29px;line-height:1.2;
+  color:var(--wine);margin:14px 0 8px;text-shadow:0 1px 14px rgba(255,255,255,.9)}
+.tag{font-weight:500;font-size:16px;line-height:1.45;color:#2f2628;text-shadow:0 1px 12px rgba(255,255,255,.95)}
+.social{display:flex;justify-content:center;gap:12px;margin-top:18px;flex-wrap:wrap}
+.social a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,253,249,.9);border:1px solid var(--line);color:var(--wine);transition:.2s;
+  box-shadow:0 2px 10px rgba(0,0,0,.08)}
 .social a:hover{background:var(--wine);color:#fff}
-.social svg{width:19px;height:19px;fill:currentColor}
+.social svg{width:22px;height:22px;fill:currentColor}
 
 /* карточки */
-.list{display:flex;flex-direction:column;gap:10px}
-.card{display:flex;align-items:center;gap:12px;padding:8px 12px 8px 8px;border-radius:16px;
-  background:var(--card);border:1px solid var(--line);text-decoration:none;color:inherit;
-  box-shadow:0 2px 10px rgba(91,40,49,.06);transition:transform .15s,box-shadow .15s;
-  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-a.card:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(91,40,49,.12)}
-.card img{width:58px;height:58px;border-radius:12px;object-fit:cover;flex:none;background:#fff}
+.list{display:flex;flex-direction:column;gap:12px}
+.card{display:flex;align-items:center;gap:14px;padding:10px 16px 10px 10px;border-radius:20px;min-height:96px;
+  background:var(--card);border:1px solid rgba(255,255,255,.6);text-decoration:none;color:inherit;
+  box-shadow:0 4px 18px rgba(0,0,0,.10);transition:transform .15s,box-shadow .15s;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+a.card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.card img{width:76px;height:76px;border-radius:14px;object-fit:cover;flex:none;background:#fff}
 .txt{flex:1;min-width:0}
-.t{font-weight:600;font-size:14px;line-height:1.3}
-.s{font-weight:400;font-size:12px;line-height:1.35;color:var(--muted);margin-top:2px}
-.arr{flex:none;width:16px;height:16px;fill:none;stroke:var(--gold-d);stroke-width:2;opacity:.8}
+.t{font-weight:600;font-size:17px;line-height:1.3}
+.s{font-weight:400;font-size:14.5px;line-height:1.4;color:#4f4547;margin-top:3px}
+.arr{flex:none;width:20px;height:20px;fill:none;stroke:var(--gold-d);stroke-width:2.2}
 
 /* главная карточка */
-.card.hot{background:linear-gradient(135deg,var(--wine) 0%,var(--wine-d) 100%);border-color:var(--wine);
-  color:#fff;box-shadow:0 8px 24px rgba(116,32,47,.28)}
-.card.hot .s{color:rgba(255,255,255,.82)}
+.card.hot{background:linear-gradient(135deg,rgba(116,32,47,.96) 0%,rgba(91,40,49,.96) 100%);border-color:var(--wine);
+  color:#fff;box-shadow:0 10px 30px rgba(116,32,47,.35)}
+.card.hot .s{color:rgba(255,255,255,.88)}
 .card.hot .arr{stroke:var(--gold)}
-.card.hot img{width:66px;height:66px;border:1.5px solid var(--gold)}
-.badge{display:inline-block;margin-bottom:5px;padding:3px 9px;border-radius:99px;
-  background:var(--gold);color:var(--wine-d);font-size:10.5px;font-weight:600;letter-spacing:.02em}
+.card.hot img{width:86px;height:86px;border:2px solid var(--gold)}
+.badge{display:inline-block;margin-bottom:6px;padding:4px 11px;border-radius:99px;
+  background:var(--gold);color:var(--wine-d);font-size:12.5px;font-weight:600;line-height:1.3}
 
 /* карточка с несколькими кнопками */
-.btns{display:flex;gap:6px;margin-top:7px}
-.btns a{padding:5px 12px;border-radius:99px;font-size:11.5px;font-weight:600;text-decoration:none;
-  color:var(--wine);border:1px solid var(--wine);transition:.2s}
+.btns{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
+.btns a,.btns span{padding:7px 14px;border-radius:99px;font-size:13.5px;font-weight:600;text-decoration:none;
+  color:var(--wine);border:1.5px solid var(--wine);transition:.2s}
 .btns a:hover{background:var(--wine);color:#fff}
+.btns span{opacity:.45;border-style:dashed}
 
-footer{text-align:center;margin-top:26px;font-size:11px;color:var(--muted);font-weight:300}
+footer{text-align:center;margin-top:28px;font-size:13px;color:#2f2628;font-weight:400;text-shadow:0 1px 10px rgba(255,255,255,.9)}
 footer a{color:inherit}
 </style>
 </head>
 <body>
+<video class="bg" src="img/fog.mp4" poster="img/fog.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
 <div class="wrap">
   <header>
     <img class="avatar" src="img/logo.webp" alt="АКМ">
@@ -94,7 +97,7 @@ footer a{color:inherit}
    hot: true — выделенная бордовая карточка.
    badge + until — плашка, которая сама исчезнет после даты (по Вене).
    buttons — несколько маленьких кнопок внутри одной карточки.
-   Пустая ссылка url: "" — кнопка не показывается.
+   Пустая ссылка url: "" — карточка не показывается (маленькая кнопка — показывается бледной).
    ===================================================================== */
 const LINKS = [
   { title: "Ламрим 2 вживую и онлайн",
@@ -147,8 +150,8 @@ const LINKS = [
     sub: "Присоединяйтесь, если хотите преподавать курсы ACI!",
     img: "trainers.webp",
     buttons: [
-      { label: "Русский",     url: "https://t.me/+tOlBiqu-TtQ0ODFi" },
-      { label: "Українська",  url: "" }   /* ← вставить ссылку на украинский канал */
+      { label: "Русскоязычный трек", url: "https://t.me/+tOlBiqu-TtQ0ODFi" },
+      { label: "Україномовний трек", url: "" }   /* ← вставить ссылку на украинский канал */
     ] },
 
   { title: "108 000 Арий",
@@ -201,7 +204,7 @@ document.getElementById('list').innerHTML = LINKS.map(l => {
   const badge = (l.badge && (!l.until || today <= l.until)) ? `<span class="badge">${esc(l.badge)}</span>` : '';
   const img = l.img ? `<img src="img/${esc(l.img)}" alt="" loading="lazy">` : '';
   if (l.buttons) {
-    const b = l.buttons.filter(x=>x.url).map(x=>`<a href="${esc(tag(x.url))}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join('');
+    const b = l.buttons.map(x=> x.url ? `<a href="${esc(tag(x.url))}" target="_blank" rel="noopener">${esc(x.label)}</a>` : `<span title="ссылка скоро">${esc(x.label)}</span>`).join('');
     if (!b) return '';
     return `<div class="card${l.hot?' hot':''}">${img}<div class="txt">${badge}<div class="t">${esc(l.title)}</div>${l.sub?`<div class="s">${esc(l.sub)}</div>`:''}<div class="btns">${b}</div></div></div>`;
   }
