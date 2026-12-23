@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lam Rim 2 · Praktiken des Samen-Systems für den Alltag</title>
-<meta name="description" content="Lam Rim 2 mit Peter und Maria Mörtl, 14.–16. Mai 2027. Vor Ort — Platzreservierung mit 50 € Anzahlung bis 23. Dezember. Online — kostenlos.">
+<meta name="description" content="Lam Rim 2 mit Peter und Maria Mörtl, 14.–16. Mai 2027, Wien und online. Vor Ort — trag dich in die Warteliste ein und erfahre als Erste:r Ort und Preis. Online — kostenlos.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lam Rim 2 · Praktiken des Samen-Systems für den Alltag">
-<meta property="og:description" content="Die nächste Etappe des Zyklus mit Peter und Maria Mörtl. Reserviere deinen Platz mit 50 € Anzahlung — nur bis 23. Dezember.">
+<meta property="og:description" content="Die nächste Stufe des Zyklus mit Peter und Maria Mörtl. 14.–16. Mai 2027, Wien und online.">
 <meta property="og:image" content="https://staircase.classicwisdomacademy.com/lamrim2/img/teachers-selfie.webp">
 <meta name="theme-color" content="#1a1012">
 <meta name="robots" content="noindex">
@@ -860,6 +860,8 @@ body{font-weight:500}
 .l2-badge i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(221,174,53,.7);animation:pulse 1.8s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(221,174,53,0)}100%{box-shadow:0 0 0 0 rgba(221,174,53,0)}}
 .offer{position:relative;z-index:2;max-width:560px;padding:20px 24px 18px;border-radius:24px;background:linear-gradient(135deg,rgba(138,51,64,.92),rgba(58,18,25,.92));border:1.5px solid rgba(243,217,145,.75);box-shadow:0 0 0 0 rgba(221,174,53,.5),0 24px 60px -20px rgba(0,0,0,.7);animation:ofglow 2.6s ease-in-out infinite}
+.offer.calm{animation:none;background:linear-gradient(135deg,rgba(58,18,25,.82),rgba(30,10,14,.82))}
+.price.wl{font-size:clamp(28px,3.4vw,40px);line-height:1.1}
 @keyframes ofglow{50%{box-shadow:0 0 0 6px rgba(221,174,53,.12),0 24px 60px -20px rgba(0,0,0,.7)}}
 .of-top{display:flex;align-items:center;gap:8px;font-weight:800;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l)}
 .of-fire{font-size:18px}
@@ -899,7 +901,7 @@ body{font-weight:500}
       <a class="on" href="/lamrim2/de/" hreflang="de" aria-current="page">DE</a>
     </div>
     <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="mnav"><span class="burger" aria-hidden="true"></span><span class="menu-txt">Menü</span></button>
-    <a class="btn btn-gold" href="#tickets">Jetzt buchen</a>
+    <a class="btn btn-gold" href="#tickets">Warteliste</a>
   </div>
 </header>
 <nav class="mnav" id="mnav" aria-label="Menü" hidden>
@@ -922,15 +924,14 @@ body{font-weight:500}
         <h1 class="pro-name"><span class="grad">Lam Rim 2</span></h1>
         <p class="pro"><span class="hand-pill"><span class="hand">der nächste Schritt auf&nbsp;dem&nbsp;Weg<i class="pencil" aria-hidden="true"></i></span></span></p>
         <p class="pro-title">Praktiken des Samen-Systems für&nbsp;den&nbsp;Alltag</p>
-        <p class="series">mit Peter und Maria Mörtl <i aria-hidden="true">·</i> <span>14.–16. Mai 2027</span></p>
-        <div class="offer" role="note">
-          <p class="of-top"><span class="of-fire" aria-hidden="true">🔥</span>Nur 3 Tage · 21.–23. Dezember</p>
-          <p class="of-main">Der früheste Preis&nbsp;— <span>nur für alle, die in diesen 3&nbsp;Tagen 50&nbsp;€ anzahlen</span></p>
-          <p class="of-sub">Nach dem 23.&nbsp;Dezember wird die Teilnahme teurer</p>
-          <div class="of-timer" id="of-timer" aria-label="Verbleibende Zeit zum Buchen"><div><b data-k="d">0</b><i>Tg</i></div><div><b data-k="h">00</b><i>Std</i></div><div><b data-k="m">00</b><i>Min</i></div><div><b data-k="s">00</b><i>Sek</i></div></div>
+        <p class="series">mit Peter und Maria Mörtl <i aria-hidden="true">·</i> <span>14.–16. Mai 2027</span> <i aria-hidden="true">·</i> <span>Wien &amp; online</span></p>
+        <div class="offer calm" role="note">
+          <p class="of-top">Warteliste</p>
+          <p class="of-main">Veranstaltungsort und Preis für die Teilnahme vor Ort stehen noch nicht fest.</p>
+          <p class="of-sub">Trag dich in die Warteliste ein&nbsp;– du erfährst als Erste:r von Saal, Preis und Verkaufsstart.</p>
         </div>
         <div class="ctas">
-          <a class="btn btn-gold" href="#tickets">Platz für&nbsp;50&nbsp;€ reservieren <span class="ar" aria-hidden="true">→</span></a>
+          <a class="btn btn-gold" href="https://t.me/academy_classical_wisdom_bot?start=lamrim2-waitlist-de" target="_blank" rel="noopener">Auf die Warteliste <span class="ar" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="https://t.me/academy_classical_wisdom_bot?start=lamrim2-online-de" target="_blank" rel="noopener">Kostenlos online teilnehmen</a>
         </div>
       </div>
@@ -1018,21 +1019,21 @@ body{font-weight:500}
   <section class="sec dark" id="tickets">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="eyebrow">Teilnahmemöglichkeiten</p><h2>Reserviere <span class="grad">deinen Platz</span></h2></div>
+        <div><p class="eyebrow">Teilnahmemöglichkeiten</p><h2>So kannst du <span class="grad">teilnehmen</span></h2></div>
         <p>14.–16. Mai 2027</p>
       </div>
       <div class="tar two">
         <article class="tc rec">
           <h3>Vor Ort</h3>
-          <div class="price">50&nbsp;<small>€</small></div>
-          <p class="pre">Anzahlung · Platzreservierung</p>
+          <div class="price wl">Warteliste</div>
+          <p class="pre">Wien · Ort und Preis folgen</p>
           <ul>
-            <li>Mit 50&nbsp;€ Anzahlung sicherst du dir deinen Platz beim Lam Rim&nbsp;2</li>
-            <li>Wer jetzt bucht, bekommt den niedrigsten Preis&nbsp;— nur für dich</li>
-            <li>Den endgültigen Preis geben wir bekannt, sobald der Saal feststeht</li>
+            <li>Die Unterweisungen finden live in Wien statt&nbsp;– mit Peter und Maria Mörtl im selben Saal</li>
+            <li>Wir wählen gerade den Saal aus und legen den Preis fest</li>
+            <li>Über die Warteliste erfährst du als Erste:r Ort, Preis und Verkaufsstart</li>
           </ul>
-          <p class="seats">Zu&nbsp;diesem Preis kannst du nur 3&nbsp;Tage buchen&nbsp;— bis einschließlich 23.&nbsp;Dezember.</p>
-          <a class="btn btn-dark" href="https://secure.wayforpay.com/button/bd9d7b129658f" target="_blank" rel="noopener">50&nbsp;€ anzahlen <span class="ar" aria-hidden="true">→</span></a>
+          <p class="seats">Ein Telegram-Bot öffnet sich&nbsp;– das dauert nur eine Minute</p>
+          <a class="btn btn-dark" href="https://t.me/academy_classical_wisdom_bot?start=lamrim2-waitlist-de" target="_blank" rel="noopener">Auf die Warteliste <span class="ar" aria-hidden="true">→</span></a>
         </article>
         <article class="tc free">
           <h3>Online</h3>
@@ -1043,9 +1044,9 @@ body{font-weight:500}
         </article>
       </div>
       <ol class="howbook">
-        <li><b>Warum eine Anzahlung</b>Wir wählen noch den Saal aus und können den endgültigen Preis daher noch nicht nennen. Die Anzahlung hilft uns zu&nbsp;verstehen, wie viele wir sein werden.</li>
-        <li><b>Was die Buchung bringt</b>Dein Platz und der niedrigste Teilnahmepreis sind dir sicher&nbsp;— für alle anderen wird der Preis höher sein.</li>
-        <li><b>Nur 3 Tage</b>Die Buchung mit Anzahlung ist bis einschließlich 23.&nbsp;Dezember möglich.</li>
+        <li><b>Warum eine Warteliste?</b>Wir wählen noch den Saal aus und können den Endpreis daher noch nicht nennen. Die Anmeldungen zeigen uns, wie viele wir sein werden.</li>
+        <li><b>Was hast du davon?</b>Sobald Ort und Preis feststehen, erfährt die Warteliste es zuerst&nbsp;– noch vor dem allgemeinen Newsletter.</li>
+        <li><b>Schon 50&nbsp;€ angezahlt?</b>Dein Platz und der früheste Preis sind gesichert. Alle Details kommen in den Teilnehmer-Chat „Lam Rim 2 · IN PERSON“.</li>
       </ol>
     </div>
   </section>

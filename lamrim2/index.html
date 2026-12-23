@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ламрим 2 · Практики системы семян для ежедневной жизни</title>
-<meta name="description" content="Ламрим 2 с Питером и Марией Мёртл, 14–16 мая 2027. Вживую — бронирование места предоплатой 50 € до 23 декабря. Онлайн — бесплатно.">
+<meta name="description" content="Ламрим 2 с Питером и Марией Мёртл, 14–16 мая 2027, Вена и онлайн. Вживую — запишитесь в лист ожидания и первыми узнайте место и цену. Онлайн — бесплатно.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ламрим 2 · Практики системы семян для ежедневной жизни">
-<meta property="og:description" content="Следующий этап цикла с Питером и Марией Мёртл. Забронируйте место предоплатой 50 € — только до 23 декабря.">
+<meta property="og:description" content="Следующий этап цикла с Питером и Марией Мёртл. 14–16 мая 2027, Вена и онлайн.">
 <meta property="og:image" content="https://staircase.classicwisdomacademy.com/lamrim2/img/teachers-selfie.webp">
 <meta name="theme-color" content="#1a1012">
 <meta name="robots" content="noindex">
@@ -860,6 +860,8 @@ body{font-weight:500}
 .l2-badge i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(221,174,53,.7);animation:pulse 1.8s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(221,174,53,0)}100%{box-shadow:0 0 0 0 rgba(221,174,53,0)}}
 .offer{position:relative;z-index:2;max-width:560px;padding:20px 24px 18px;border-radius:24px;background:linear-gradient(135deg,rgba(138,51,64,.92),rgba(58,18,25,.92));border:1.5px solid rgba(243,217,145,.75);box-shadow:0 0 0 0 rgba(221,174,53,.5),0 24px 60px -20px rgba(0,0,0,.7);animation:ofglow 2.6s ease-in-out infinite}
+.offer.calm{animation:none;background:linear-gradient(135deg,rgba(58,18,25,.82),rgba(30,10,14,.82))}
+.price.wl{font-size:clamp(28px,3.4vw,40px);line-height:1.1}
 @keyframes ofglow{50%{box-shadow:0 0 0 6px rgba(221,174,53,.12),0 24px 60px -20px rgba(0,0,0,.7)}}
 .of-top{display:flex;align-items:center;gap:8px;font-weight:800;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l)}
 .of-fire{font-size:18px}
@@ -899,7 +901,7 @@ body{font-weight:500}
       <a href="/lamrim2/de/" hreflang="de">DE</a>
     </div>
     <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="mnav"><span class="burger" aria-hidden="true"></span><span class="menu-txt">Меню</span></button>
-    <a class="btn btn-gold" href="#tickets">Забронировать</a>
+    <a class="btn btn-gold" href="#tickets">Лист ожидания</a>
   </div>
 </header>
 <nav class="mnav" id="mnav" aria-label="Меню" hidden>
@@ -922,15 +924,14 @@ body{font-weight:500}
         <h1 class="pro-name"><span class="grad">Ламрим 2</span></h1>
         <p class="pro"><span class="hand-pill"><span class="hand">следующий шаг на&nbsp;пути<i class="pencil" aria-hidden="true"></i></span></span></p>
         <p class="pro-title">Практики системы семян для&nbsp;ежедневной жизни</p>
-        <p class="series">с&nbsp;Питером и&nbsp;Марией Мёртл <i aria-hidden="true">·</i> <span>14–16 мая 2027</span></p>
-        <div class="offer" role="note">
-          <p class="of-top"><span class="of-fire" aria-hidden="true">🔥</span>Только 3 дня · 21–23 декабря</p>
-          <p class="of-main">Самая ранняя цена&nbsp;— <span>только для&nbsp;тех, кто внесёт предоплату 50&nbsp;€ в&nbsp;эти 3&nbsp;дня</span></p>
-          <p class="of-sub">После 23&nbsp;декабря участие будет стоить дороже</p>
-          <div class="of-timer" id="of-timer" aria-label="До конца бронирования"><div><b data-k="d">0</b><i>дн</i></div><div><b data-k="h">00</b><i>час</i></div><div><b data-k="m">00</b><i>мин</i></div><div><b data-k="s">00</b><i>сек</i></div></div>
+        <p class="series">с&nbsp;Питером и&nbsp;Марией Мёртл <i aria-hidden="true">·</i> <span>14–16 мая 2027</span> <i aria-hidden="true">·</i> <span>Вена и онлайн</span></p>
+        <div class="offer calm" role="note">
+          <p class="of-top">Лист ожидания</p>
+          <p class="of-main">Место проведения и&nbsp;стоимость участия вживую сейчас уточняем.</p>
+          <p class="of-sub">Запишитесь в&nbsp;лист ожидания&nbsp;— вы первыми узнаете зал, цену и&nbsp;дату старта продаж.</p>
         </div>
         <div class="ctas">
-          <a class="btn btn-gold" href="#tickets">Забронировать место за&nbsp;50&nbsp;€ <span class="ar" aria-hidden="true">→</span></a>
+          <a class="btn btn-gold" href="https://t.me/ACI_bbot?start=lamrim2-waitlist-ru" target="_blank" rel="noopener">Записаться в&nbsp;лист ожидания <span class="ar" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="https://t.me/ACI_bbot?start=onlayn-registratsiya-lamrim" target="_blank" rel="noopener">Участвовать онлайн бесплатно</a>
         </div>
       </div>
@@ -1018,21 +1019,21 @@ body{font-weight:500}
   <section class="sec dark" id="tickets">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="eyebrow">Варианты участия</p><h2>Забронируйте <span class="grad">своё место</span></h2></div>
+        <div><p class="eyebrow">Варианты участия</p><h2>Как <span class="grad">участвовать</span></h2></div>
         <p>14–16 мая 2027</p>
       </div>
       <div class="tar two">
         <article class="tc rec">
           <h3>Вживую</h3>
-          <div class="price">50&nbsp;<small>€</small></div>
-          <p class="pre">предоплата · бронь места</p>
+          <div class="price wl">Лист ожидания</div>
+          <p class="pre">Вена · место и&nbsp;цена уточняются</p>
           <ul>
-            <li>Предоплата 50&nbsp;€ закрепляет за&nbsp;вами место на&nbsp;Ламриме&nbsp;2</li>
-            <li>Для тех, кто забронирует сейчас, будет самая низкая цена&nbsp;— только для&nbsp;вас</li>
-            <li>Итоговую стоимость объявим, когда определимся с&nbsp;залом</li>
+            <li>Учения проходят вживую в&nbsp;Вене&nbsp;— с&nbsp;Питером и&nbsp;Марией Мёртл в&nbsp;одном зале</li>
+            <li>Сейчас мы выбираем зал и&nbsp;формируем стоимость участия</li>
+            <li>Из&nbsp;листа ожидания вы первыми узнаете место, цену и&nbsp;дату открытия продаж</li>
           </ul>
-          <p class="seats">Забронировать по&nbsp;этой цене можно только 3&nbsp;дня&nbsp;— до&nbsp;23&nbsp;декабря включительно.</p>
-          <a class="btn btn-dark" href="https://secure.wayforpay.com/button/b5afbb67f7a58" target="_blank" rel="noopener">Внести предоплату 50&nbsp;€ <span class="ar" aria-hidden="true">→</span></a>
+          <p class="seats">Откроется Telegram-бот&nbsp;— анкета займёт минуту</p>
+          <a class="btn btn-dark" href="https://t.me/ACI_bbot?start=lamrim2-waitlist-ru" target="_blank" rel="noopener">Записаться в&nbsp;лист ожидания <span class="ar" aria-hidden="true">→</span></a>
         </article>
         <article class="tc free">
           <h3>Онлайн</h3>
@@ -1043,9 +1044,9 @@ body{font-weight:500}
         </article>
       </div>
       <ol class="howbook">
-        <li><b>Почему предоплата</b>Мы ещё выбираем зал, поэтому пока не&nbsp;можем назвать итоговую цену. Предоплата помогает нам понять, сколько нас будет.</li>
-        <li><b>Что даёт бронь</b>За&nbsp;вами закрепляется место и&nbsp;самая низкая стоимость участия&nbsp;— для&nbsp;всех остальных цена будет выше.</li>
-        <li><b>Только 3 дня</b>Бронирование по&nbsp;предоплате открыто до&nbsp;23&nbsp;декабря включительно.</li>
+        <li><b>Почему лист ожидания?</b>Мы ещё выбираем зал, поэтому пока не&nbsp;можем назвать итоговую цену. Анкеты помогают понять, сколько нас будет.</li>
+        <li><b>Что вы получите?</b>Как только определимся с&nbsp;местом и&nbsp;стоимостью, участники листа ожидания узнают об&nbsp;этом первыми&nbsp;— раньше общей рассылки.</li>
+        <li><b>Уже внесли предоплату 50&nbsp;€?</b>Ваше место и&nbsp;самая ранняя цена закреплены. Все подробности придут в&nbsp;чат участников «Lam Rim 2 · ВЖИВУЮ».</li>
       </ol>
     </div>
   </section>
