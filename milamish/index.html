@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Мила Мишанина — ссылки</title>
+<meta name="description" content="Людмила Мишанина — старший тренер и ментор АКМ. Курсы, медитации и проекты, куда я приглашаю.">
+<meta property="og:title" content="Мила Мишанина — ссылки">
+<meta property="og:description" content="Курсы, медитации и проекты АКМ, куда я вас приглашаю.">
+<meta property="og:image" content="https://staircase.classicwisdomacademy.com/milamish/img/mila.webp">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3a3b5">
+<link rel="icon" href="img/mila.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#74202f; --wine-d:#5b2831; --gold:#d9ab4f; --gold-d:#b8892f;
+  --ink:#2b2224; --muted:#6f6466; --card:rgba(255,253,249,.9); --line:rgba(116,32,47,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);min-height:100vh;background:#f3a3b5}
+/* фон: тёплый розовый с мягким переливом */
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;
+  background:radial-gradient(40% 35% at 20% 15%,rgba(255,226,214,.95),transparent 70%),
+             radial-gradient(45% 40% at 85% 35%,rgba(255,240,226,.75),transparent 70%),
+             radial-gradient(50% 45% at 30% 85%,rgba(222,120,150,.65),transparent 70%),
+             linear-gradient(160deg,#f7c3c9 0%,#ef9fb3 55%,#e4869f 100%);
+  animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4%,3%) scale(1.06)}}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}}
+.wrap{max-width:600px;margin:0 auto;padding:36px 14px 44px}
+
+/* шапка */
+header{text-align:center;margin-bottom:24px}
+.avatar{width:120px;height:120px;border-radius:50%;background:#fff;border:2px solid var(--gold);
+  box-shadow:0 6px 24px rgba(0,0,0,.18);object-fit:cover}
+h1{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:29px;line-height:1.2;
+  color:var(--wine);margin:14px 0 8px;text-shadow:0 1px 14px rgba(255,255,255,.9)}
+.tag{font-weight:500;font-size:15.5px;line-height:1.5;color:#2f2628;text-shadow:0 1px 12px rgba(255,255,255,.95)}
+.social{display:flex;justify-content:center;gap:12px;margin-top:18px;flex-wrap:wrap}
+.social a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,253,249,.9);border:1px solid var(--line);color:var(--wine);transition:.2s;
+  box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.social a:hover{background:var(--wine);color:#fff}
+.social svg{width:22px;height:22px;fill:currentColor}
+
+/* карточки */
+.list{display:flex;flex-direction:column;gap:12px}
+.card{display:flex;align-items:center;gap:14px;padding:10px 16px 10px 10px;border-radius:20px;min-height:96px;
+  background:var(--card);border:1px solid rgba(255,255,255,.6);text-decoration:none;color:inherit;
+  box-shadow:0 4px 18px rgba(0,0,0,.10);transition:transform .15s,box-shadow .15s;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+a.card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.card img{width:76px;height:76px;border-radius:14px;object-fit:cover;flex:none;background:#fff}
+.txt{flex:1;min-width:0}
+.t{font-weight:600;font-size:17px;line-height:1.3}
+.s{font-weight:400;font-size:14.5px;line-height:1.4;color:#4f4547;margin-top:3px}
+.arr{flex:none;width:20px;height:20px;fill:none;stroke:var(--gold-d);stroke-width:2.2}
+
+/* главная карточка */
+.card.hot{background:linear-gradient(135deg,rgba(116,32,47,.96) 0%,rgba(91,40,49,.96) 100%);border-color:var(--wine);
+  color:#fff;box-shadow:0 10px 30px rgba(116,32,47,.35)}
+.card.hot .s{color:rgba(255,255,255,.88)}
+.card.hot .arr{stroke:var(--gold)}
+.card.hot img{width:86px;height:86px;border:2px solid var(--gold)}
+.badge{display:inline-block;margin-bottom:6px;padding:4px 11px;border-radius:99px;
+  background:var(--gold);color:var(--wine-d);font-size:12.5px;font-weight:600;line-height:1.3}
+
+/* карточка с несколькими кнопками */
+.btns{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
+.btns a,.btns span{padding:7px 14px;border-radius:99px;font-size:13.5px;font-weight:600;text-decoration:none;
+  color:var(--wine);border:1.5px solid var(--wine);transition:.2s}
+.btns a:hover{background:var(--wine);color:#fff}
+.btns span{opacity:.45;border-style:dashed}
+
+footer{text-align:center;margin-top:28px;font-size:13px;color:#2f2628;font-weight:400;text-shadow:0 1px 10px rgba(255,255,255,.9)}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="avatar" src="img/mila.webp" alt="Мила Мишанина">
+    <h1>Мила Мишанина</h1>
+    <p class="tag">Старший тренер и&nbsp;ментор АКМ<br>Исполнительный директор и&nbsp;директор по&nbsp;маркетингу АКМ</p>
+    <nav class="social" id="social"></nav>
+  </header>
+  <main class="list" id="list"></main>
+  <footer>Мила Мишанина · <a href="https://classicwisdomacademy.com/">Академия Классической Мудрости</a></footer>
+</div>
+
+<script>
+/* =====================================================================
+   ВСЁ, ЧТО НУЖНО МЕНЯТЬ, — ЗДЕСЬ.
+   Одна строка { … } = одна кнопка. Порядок на странице = порядок здесь.
+   title — заголовок, sub — подпись, url — ссылка, img — картинка из папки img/.
+   hot: true — выделенная бордовая карточка.
+   badge + until — плашка, которая сама исчезнет после даты (по Вене).
+   buttons — несколько маленьких кнопок внутри одной карточки.
+   Пустая ссылка url: "" — карточка не показывается (маленькая кнопка — показывается бледной).
+   ===================================================================== */
+const LINKS = [
+  { title: "Ламрим 2 вживую и онлайн",
+    sub: "14–16 мая 2027, с Питером и Марией Мёртл. Запишитесь в лист ожидания — онлайн бесплатно",
+    url: "https://staircase.classicwisdomacademy.com/lamrim2/#tickets",
+    img: "lamrim2.webp", hot: true },
+
+  { title: "Живи как Будда: 2500 лет мудрости моими глазами",
+    sub: "Мой Telegram-блог: пропускаю мудрость через призму личного опыта",
+    url: "https://t.me/+ZAXySxdPZPg5NDFi",
+    img: "channel.webp" },
+
+  { title: "Медитации АКМ",
+    sub: "Канал о всех курсах по медитации от АКМ — для студентов и тренеров",
+    url: "https://t.me/+9fTiNZofuAtlN2Ji",
+    img: "medit.webp" },
+
+  { title: "Медитация на пустоту Кедрупа Чже (в записи)",
+    sub: "Как пересобрать свою реальность, чтобы жить так, как вы действительно хотите",
+    url: "https://ru.classicwisdomacademy.com/course/about?id=119",
+    img: "kedrup.webp" },
+
+  { title: "Обучающая платформа AKM Study",
+    sub: "Все курсы АКМ онлайн и бесплатно — начните учиться прямо сейчас",
+    img: "platform.webp",
+    buttons: [
+      { label: "Русский",     url: "https://ru.classicwisdomacademy.com/course/vitrina" },
+      { label: "Українська",  url: "https://ua.classicwisdomacademy.com/course/vitrina" }
+    ] },
+
+  { title: "Все проекты АКМ",
+    sub: "Курсы, клубы, сообщества и каналы Академии в одном месте",
+    url: "https://staircase.classicwisdomacademy.com/links/",
+    img: "logo.webp" },
+];
+
+const SOCIAL = [
+  { name: "Telegram",  url: "https://t.me/+ZAXySxdPZPg5NDFi" },
+  { name: "Instagram", url: "https://instagram.com/mila__mish" },
+  { name: "TikTok",    url: "https://tiktok.com/@mila_mish" },
+];
+/* ================== дальше трогать не нужно ================== */
+
+const ICONS = {
+  "Сайт":'<path d="M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3z"/>',
+  "Telegram":'<path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.9c.9-.3 1.6.2 1.3 1.4z"/>',
+  "YouTube":'<path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3z"/>',
+  "Instagram":'<path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/>',
+  "TikTok":'<path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.4 6.3V8.6a8.1 8.1 0 0 0 4.7 1.5V6.7a4.7 4.7 0 0 1-4.7-4.7z"/>',
+  "Facebook":'<path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/>'
+};
+
+/* метки, чтобы в статистике лендингов было видно переходы из Instagram */
+function tag(u){
+  try{ const x=new URL(u);
+    if(/classicwisdomacademy\.com$/.test(x.hostname) && !x.searchParams.has('utm_source')){
+      x.searchParams.set('utm_source','instagram'); x.searchParams.set('utm_medium','mila_bio'); }
+    return x.toString(); }catch(e){ return u; }
+}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+
+/* сегодняшняя дата по Вене, формат ГГГГ-ММ-ДД */
+const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Vienna'}).format(new Date());
+const arrow = '<svg class="arr" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>';
+
+document.getElementById('social').innerHTML = SOCIAL.map(s =>
+  `<a href="${esc(tag(s.url))}" target="_blank" rel="noopener" aria-label="${esc(s.name)}" title="${esc(s.name)}"><svg viewBox="0 0 24 24">${ICONS[s.name]||''}</svg></a>`).join('');
+
+document.getElementById('list').innerHTML = LINKS.map(l => {
+  const badge = (l.badge && (!l.until || today <= l.until)) ? `<span class="badge">${esc(l.badge)}</span>` : '';
+  const img = l.img ? `<img src="img/${esc(l.img)}" alt="" loading="lazy">` : '';
+  if (l.buttons) {
+    const b = l.buttons.map(x=> x.url ? `<a href="${esc(tag(x.url))}" target="_blank" rel="noopener">${esc(x.label)}</a>` : `<span title="ссылка скоро">${esc(x.label)}</span>`).join('');
+    if (!b) return '';
+    return `<div class="card${l.hot?' hot':''}">${img}<div class="txt">${badge}<div class="t">${esc(l.title)}</div>${l.sub?`<div class="s">${esc(l.sub)}</div>`:''}<div class="btns">${b}</div></div></div>`;
+  }
+  if (!l.url) return '';
+  return `<a class="card${l.hot?' hot':''}" href="${esc(tag(l.url))}" target="_blank" rel="noopener">${img}<div class="txt">${badge}<div class="t">${esc(l.title)}</div>${l.sub?`<div class="s">${esc(l.sub)}</div>`:''}</div>${arrow}</a>`;
+}).join('');
+</script>
+</body>
+</html>
