@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Библиотека Клуба медитации</title>
+<meta name="claude:search" content="Закрытая библиотека клуба медитации: курсы, уроки с видео, аудиомедитации, скрипты, эфиры и мануалы, разложенные по категориям. Вход через Telegram для участников клуба, поиск по курсам и преподавателям. Карточки курсов с обложками, как на обучающей онлайн-платформе.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f1ee,#18130f);--card:light-dark(#fff,#241c18);--ink:light-dark(#2a2124,#f3ebe6);--mute:light-dark(#7d6f72,#b9aaa3);
+--line:light-dark(#eadfda,#3a2e28);--rose:#a94a52;--rose2:#c4636a;--gold:#f0b04a;--blue:#3751ff;--tg:#2aabee;--soft:light-dark(#fbeee9,#2e221f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,"Gilroy",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+button,input{font:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(32px,4.4vw,50px)}
+h2{font-size:clamp(24px,2.6vw,32px)}
+h3{font-size:19px;line-height:1.25}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;background:var(--blue);color:#fff}
+.btn:focus-visible,a:focus-visible,input:focus-visible,.chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn.tg{background:var(--tg)}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn svg{width:22px;height:22px;flex:none}
+.note{font-size:13px;color:var(--mute)}
+
+/* вход */
+#gate{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:var(--rose);color:#fff}
+#gate .l{padding:clamp(32px,6vw,90px) max(16px,5vw);display:flex;flex-direction:column;justify-content:center;gap:22px}
+#gate .logo{width:92px;height:92px;border-radius:50%;background:#fff;padding:4px}
+#gate p{font-size:18px;max-width:30em;margin:0;opacity:.92}
+#gate .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#gate .acts a.sub{color:#fff;font-weight:600}
+#gate .r{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:24px;align-content:center;background:#8d3a42}
+#gate .r img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;box-shadow:0 8px 24px #0004}
+#gate .r img:nth-child(3n+2){transform:translateY(18px)}
+#gate .demo{font-size:13px;opacity:.75}
+@media(max-width:820px){#gate{grid-template-columns:minmax(0,1fr)}#gate .r{grid-template-columns:repeat(3,minmax(0,1fr));padding:16px}}
+
+/* шапка */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:68px;flex-wrap:wrap;padding-block:8px}
+header .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:17px;line-height:1.1}
+header .brand img{width:40px;height:40px;border-radius:50%}
+header .brand small{display:block;font-weight:600;font-size:13px;color:var(--mute)}
+#q{flex:1 1 260px;min-height:44px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;background:var(--card);color:var(--ink);font-size:16px}
+.me{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.me .dot{width:10px;height:10px;border-radius:50%;background:#3cb371}
+.me button{background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;min-height:44px}
+
+/* главная */
+.hero{background:var(--rose);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,4vw,56px)}
+.hero img{border-radius:16px;aspect-ratio:16/9;object-fit:cover;box-shadow:0 16px 40px #0005}
+.hero .tag{display:inline-block;background:#fff;color:var(--rose);font-weight:700;font-size:14px;padding:5px 12px;border-radius:99px;margin-bottom:14px}
+.hero p{font-size:17px;opacity:.92;margin:14px 0 22px}
+.hero .btn{background:var(--gold);color:#2a1a0a}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:26px;font-size:15px;opacity:.9}
+.stats b{font-size:26px;display:block;line-height:1.1}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero img{order:-1}}
+
+.chips{display:flex;gap:8px;overflow-x:auto;padding:22px 0 6px;scrollbar-width:none}
+.chip{flex:none;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cat{padding-top:30px}
+.cat .hd{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.cat .hd span{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:20px}
+.card{background:var(--card);border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px #a94a5222}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card .b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .k{font-size:13px;font-weight:700;color:var(--rose2)}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.card .m{margin-top:auto;padding-top:10px;font-size:14px;font-weight:700}
+main{padding-bottom:70px}
+
+/* курс и урок */
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;color:var(--mute);padding:22px 0 14px}
+.crumbs a{color:var(--mute)}
+.chead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(18px,3vw,40px);align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(14px,2vw,22px)}
+.chead img{border-radius:12px;aspect-ratio:16/9;object-fit:cover}
+.chead p{color:var(--mute);margin:10px 0 0}
+.chead .who{margin-top:14px;font-size:15px}
+@media(max-width:760px){.chead{grid-template-columns:minmax(0,1fr)}}
+.cols:has(>.side:only-child){grid-template-columns:minmax(0,1fr)}
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;margin-top:28px;align-items:start}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,2.4vw,28px)}
+.panel>h2{margin-bottom:14px}
+.les{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.les a{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center;padding:10px;border-radius:12px;text-decoration:none}
+.les a:hover{background:var(--soft)}
+.les img,.les .ph{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:var(--soft)}
+.les .n{font-size:13px;color:var(--mute);font-weight:600}
+.les b{display:block;line-height:1.3}
+@media(max-width:480px){.les a{grid-template-columns:88px minmax(0,1fr)}.les img,.les .ph{width:88px}}
+.doc{font-size:16.5px;max-width:70ch}
+.doc h3{margin:26px 0 8px;color:var(--rose)}
+.doc h3:first-child{margin-top:0}
+.doc p{margin:0 0 10px}
+.doc ul,.doc ol{margin:0 0 12px;padding-left:22px}
+.doc li{margin:3px 0}
+.doc a{color:var(--blue);font-weight:600}
+.vid{display:block;position:relative;border-radius:14px;overflow:hidden;margin:10px 0 16px;background:#000;aspect-ratio:16/9;text-decoration:none;color:#fff;border:0;width:100%;padding:0;cursor:pointer}
+.vid img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.doc .vid,.doc .vid span{color:#fff;text-decoration:none}
+.vid span{position:absolute;inset:auto 0 0 0;padding:14px 16px;background:linear-gradient(transparent,#000c);font-weight:700;text-align:left;display:flex;align-items:center;gap:10px}
+.vid span::before{content:"";width:0;height:0;border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;flex:none}
+.vid iframe{width:100%;height:100%;border:0}
+.vid.pl{aspect-ratio:auto;background:var(--soft);color:var(--ink);display:flex;align-items:center;gap:14px;padding:12px}
+.vid.pl img{width:120px;aspect-ratio:16/9;border-radius:8px;opacity:1}
+.doc .vid.pl,.doc .vid.pl span{color:var(--ink)}
+.vid.pl span{position:static;background:none;padding:0}
+.vid.pl span::before{border-left-color:var(--rose)}
+.file{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:var(--soft);margin:8px 0 14px;text-decoration:none;color:var(--ink)}
+.file i{flex:none;width:40px;height:40px;border-radius:10px;background:var(--rose);color:#fff;font-style:normal;font-weight:800;font-size:12px;display:grid;place-items:center}
+.file div{flex:1}
+.file b{display:block;line-height:1.3;font-size:15px}
+.file small{color:var(--mute)}
+.file audio{width:100%;margin-top:6px}
+.vw{margin:10px 0 18px}.vw .vid{margin:0}
+.tgnote{display:flex;align-items:center;gap:12px;margin-top:16px;padding:10px 14px;border-radius:12px;background:var(--soft);color:var(--ink);text-decoration:none;font-size:14px;line-height:1.35;max-width:560px}
+.tgnote i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--tg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9.8 15.6l-.4 5.2c.6 0 .8-.3 1.1-.6l2.6-2.5 5.4 4c1 .5 1.7.3 2-.9L24 3.6c.3-1.5-.6-2.1-1.6-1.7L1.2 10.1c-1.4.6-1.4 1.4-.2 1.8l5.4 1.7L19 5.7c.6-.4 1.1-.2.7.2z'/%3E%3C/svg%3E") center/15px no-repeat}
+.tgnote{box-sizing:border-box}.tgnote span{flex:1;min-width:0}
+.tgnote em{flex:none;margin-left:auto;font-style:normal;font-weight:700;color:var(--tg);white-space:nowrap}
+.tgalt{display:inline-flex;align-items:center;gap:8px;min-height:40px;font-size:14px;font-weight:600;color:var(--mute)!important;text-decoration:none}
+.tgalt::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--tg)}
+.side{display:grid;gap:28px}
+.mans{display:grid;gap:10px}
+.man{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:16px;align-items:start;padding:14px;border-radius:14px;background:var(--soft);text-decoration:none;color:var(--ink)}
+.man .mt{width:72px;aspect-ratio:1/1.41;object-fit:cover;object-position:top;border-radius:6px;box-shadow:0 2px 8px rgba(60,30,40,.18);background:#fff}
+a.man:hover .mt{transform:translateY(-2px);transition:transform .2s}
+.man i{width:72px;aspect-ratio:1/1.41;border-radius:8px;background:var(--rose);color:#fff;font-style:normal;font-weight:800;font-size:12px;display:grid;place-items:center}
+.man b{display:block;line-height:1.3;font-size:16px}
+.man .a{font-size:14px;color:var(--rose2);font-weight:700}
+.man p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+.man .go{align-self:center;font-weight:700;font-size:14px;color:var(--blue);white-space:nowrap}
+.man .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.man .tags span{font-size:13px;background:var(--card);border-radius:99px;padding:2px 10px}
+@media(max-width:520px){.man{grid-template-columns:56px minmax(0,1fr)}.man i,.man .mt{width:56px}.man .go{display:none}}
+.lnk{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:10px;background:var(--soft);font-weight:700;text-decoration:none;color:var(--ink)!important;margin:2px 6px 8px 0}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;background:var(--card)}
+.pager a small{display:block;color:var(--mute)}
+.pager a.nx{text-align:right}
+.hits{display:grid;gap:8px;margin-top:20px}
+.hits a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;text-decoration:none}
+.hits small{color:var(--mute)}
+.empty{padding:40px 0;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px}
+@media(max-width:640px){header{position:static}header .me{margin-left:auto}#q{order:3;flex-basis:100%}.me .dot+span{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="gate" hidden>
+  <div class="l">
+    <img class="logo" src="logo.png" alt="Клуб медитации АКМ">
+    <h1>Библиотека Клуба медитации АКМ</h1>
+    <p>Курсы, уроки, аудиомедитации, скрипты, эфиры и мануалы клуба — в одном месте. Доступ открыт участникам клуба.</p>
+    <div class="acts">
+      <button class="btn tg" id="login"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M9.8 15.6l-.4 5.2c.6 0 .8-.3 1.1-.6l2.6-2.5 5.4 4c1 .5 1.7.3 2-.9L24 3.6c.3-1.5-.6-2.1-1.6-1.7L1.2 10.1c-1.4.6-1.4 1.4-.2 1.8l5.4 1.7L19 5.7c.6-.4 1.1-.2.7.2z"/></svg>Войти через Telegram</button>
+      <a class="sub" href="https://t.me/Meditation_club_acm_bot?start=649c00d0dbae8e42c708b9d4">Ещё нет подписки? Вступить в клуб</a>
+    </div>
+    <p class="demo">Прототип: вход пока без проверки. На сайте Telegram сверит, что вы в канале клуба.</p>
+  </div>
+  <div class="r" id="gateCovers"></div>
+</div>
+
+<div id="app" hidden>
+  <header><div class="wrap">
+    <a class="brand" href="#top"><img src="logo.png" alt=""><span>Библиотека клуба<small>Клуб медитации АКМ</small></span></a>
+    <input id="q" type="search" placeholder="Найти курс, урок или преподавателя" aria-label="Поиск по библиотеке">
+    <div class="me"><span class="dot"></span><span>Участник клуба</span><button id="logout">Выйти</button></div>
+  </div></header>
+  <main id="view"></main>
+  <footer><div class="wrap">
+    <span>Клуб медитации АКМ</span>
+    <a href="https://t.me/+2FOgDGwJgUtkOWQy">Техподдержка</a>
+    <a href="https://staircase.classicwisdomacademy.com/meditationclub/">О клубе</a>
+  </div></footer>
+</div>
+
+<script>
+{
+const LIVE = /classicwisdomacademy\.com$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+const FILES = LIVE && !location.hostname.startsWith('staircase.'); // демо на staircase — без PDF/аудио
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D = null, cat = 'all';
+
+const ytId = u => (u.match(/(?:youtu\.be\/|v=|\/live\/|\/embed\/)([\w-]{11})/) || [])[1];
+const isPl = u => /playlist\?list=/.test(u);
+const plain = s => (s || []).map(x => x[0]).join('').trim();
+const linkLabel = (t, u) => {
+  const clean = t.replace(/[<>»«]+/g, '').replace(/[➡️👉👈⬅]/gu, '').trim();
+  if (clean && !/^(здесь|ссылке|по ссылке|ссылка)$/i.test(clean)) return clean;
+  if (/youtube|youtu\.be/.test(u)) return isPl(u) ? 'Плейлист на YouTube' : 'Видео на YouTube';
+  if (/docs\.google\.com\/document/.test(u)) return 'Открыть документ';
+  if (/drive\.google/.test(u)) return 'Открыть на Google Диске';
+  if (/t\.me/.test(u)) return 'Открыть в Telegram';
+  return 'Открыть';
+};
+const segHtml = s => (s || []).map(x => x[1] ? `<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(linkLabel(x[0], x[1]))}</a>` : esc(x[0])).join('');
+
+// Одна ссылка на видеоархив в Telegram на весь курс (для тех, у кого не открывается YouTube)
+const TG_ARCHIVE = { title: 'Видеоархив клуба медитации АКМ', url: 'https://t.me/c/2372866255/1' };
+const hasVideo = c => [...c.items, ...c.lessons.flatMap(l => l.items)].some(i => i.k === 'video');
+const tgNote = () => `<a class="tgnote" href="${TG_ARCHIVE.url}" target="_blank" rel="noopener"><i></i><span><b>Не открывается YouTube?</b> Все видео клуба есть в Telegram-группе «${esc(TG_ARCHIVE.title)}»</span><em>Открыть</em></a>`;
+function video(u, title) {
+  return `<div class="vw">${player(u, title)}</div>`;
+}
+function player(u, title) {
+  const id = ytId(u);
+  if (isPl(u)) return `<a class="vid pl" href="${esc(u)}" target="_blank" rel="noopener"><span>Плейлист с видео на YouTube</span></a>`;
+  const th = id ? `<img src="thumbs/${id}.jpg" alt="" loading="lazy">` : '';
+  if (LIVE && id) return `<button class="vid" data-yt="${id}">${th}<span>${esc(title || 'Смотреть видео')}</span></button>`;
+  return `<a class="vid" href="${esc(u)}" target="_blank" rel="noopener">${th}<span>${esc(title || 'Смотреть на YouTube')}</span></a>`;
+}
+function file(i) {
+  const ext = (i.n.split('.').pop() || '').toUpperCase().slice(0, 4);
+  const src = 'files/' + encodeURIComponent(i.src || '');
+  if (i.k === 'audio') return `<div class="file"><i>♪</i><div><b>${esc(i.n.replace(/\.\w+$/, '').replace(/[-_]/g, ' '))}</b><small>Аудио · ${i.mb} МБ</small>${FILES && i.src ? `<audio controls preload="none" src="${src}"></audio>` : ''}</div></div>`;
+  const tag = FILES && i.src ? 'a' : 'div';
+  return `<${tag} class="file"${tag === 'a' ? ` href="${src}" target="_blank" rel="noopener"` : ''}><i>${esc(ext || 'PDF')}</i><div><b>${esc(i.n.replace(/\.\w+$/, '').replace(/[_]/g, ' '))}</b><small>${esc(ext)} · ${i.mb} МБ${FILES ? '' : ' · файл переедет на наш сервер'}</small></div></${tag}>`;
+}
+function doc(items) {
+  let h = '', list = null, lastH = '';
+  const close = () => { if (list) { h += `</${list}>`; list = null; } };
+  for (const i of items) {
+    if (i.k === 'li' || i.k === 'ol') {
+      const t = i.k === 'li' ? 'ul' : 'ol';
+      if (list !== t) { close(); h += `<${t}>`; list = t; }
+      h += `<li>${segHtml(i.s)}</li>`; continue;
+    }
+    close();
+    if (i.k === 'h') { h += `<h3>${esc(i.t)}</h3>`; lastH = i.t; }
+    else if (i.k === 'p') {
+      const only = i.s.length <= 2 && i.s.some(x => x[1]) && plain(i.s).length < 40;
+      h += only ? i.s.filter(x => x[1]).map(x => `<a class="lnk" href="${esc(x[1])}" target="_blank" rel="noopener">${esc(linkLabel(x[0], x[1]))}</a>`).join('') : `<p>${segHtml(i.s)}</p>`;
+    }
+    else if (i.k === 'video') h += video(i.u, lastH);
+    else if (i.k === 'file' || i.k === 'audio') h += file(i);
+  }
+  close();
+  return h;
+}
+const MONTHS = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+const fmtDate = d => { const [y, m, dd] = (d || '').split('-').map(Number); return y ? `${dd} ${MONTHS[m - 1]} ${y}` : ''; };
+const DATED = ['efiry', 'retreats'];
+function manual(m, tags) {
+  const href = m.url || (FILES && m.src ? 'files/' + encodeURIComponent(m.src) : '');
+  const tag = href ? 'a' : 'div';
+  const where = tags ? m.courses.map(id => course(id)).filter(Boolean).map(c => `<span>${esc(c.title)}</span>`).join('') : '';
+  const size = m.mb ? `PDF · ${m.mb} МБ` : 'Google Диск';
+  return `<${tag} class="man"${href ? ` href="${esc(href)}" target="_blank" rel="noopener"` : ''}>${m.thumb ? `<img class="mt" src="${esc(m.thumb)}" alt="" loading="lazy">` : '<i>PDF</i>'}<div>
+    <b>${esc(m.title)}</b>${m.author ? `<span class="a">${esc(m.author)}</span>` : ''}
+    ${m.desc ? `<p>${esc(m.desc)}</p>` : ''}<p style="font-size:13px">${size}${href ? '' : ' · файл переедет на наш сервер'}</p>
+    ${where ? `<div class="tags">${where}</div>` : ''}</div>${href ? '<span class="go">Открыть</span>' : ''}</${tag}>`;
+}
+const firstThumb = l => { const v = l.items.find(i => i.k === 'video' && ytId(i.u)); return v ? `thumbs/${ytId(v.u)}.jpg` : ''; };
+const course = id => D.courses.find(c => c.id === id);
+const plural = (n, a, b, c) => n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? b : c;
+const meta = c => {
+  if (c.cat === 'manual') { const f = D.manuals.length; return `${f} ${plural(f, 'мануал', 'мануала', 'мануалов')}`; }
+  if (DATED.includes(c.id)) { const n = c.lessons.length; return `${n} ${plural(n, 'запись', 'записи', 'записей')}`; }
+  const n = c.lessons.length, v = [...c.items, ...c.lessons.flatMap(l => l.items)].filter(i => i.k === 'video').length;
+  const t = (c.teachers || []);
+  return [n ? `${n} ${plural(n, 'урок', 'урока', 'уроков')}` : v ? `${v} видео` : '', t.length ? (t.length > 2 ? `${t[0]} и ещё ${t.length - 1}` : t.join(' и ')) : ''].filter(Boolean).join(' · ');
+};
+const card = c => `<a class="card" href="#c-${c.id}"><img src="covers/${c.cover}.jpg" alt="" loading="lazy"><div class="b"><span class="k">${esc(D.cats.find(x => x.id === c.cat).title)}</span><h3>${esc(c.title)}</h3><p>${esc(c.sub)}</p><span class="m">${esc(meta(c) || 'Открыть')}</span></div></a>`;
+
+function home() {
+  const start = course('osnovy');
+  const nL = D.courses.reduce((a, c) => a + c.lessons.length, 0);
+  const nV = D.courses.reduce((a, c) => a + [...c.items, ...c.lessons.flatMap(l => l.items)].filter(i => i.k === 'video').length, 0);
+  const nF = D.manuals.length + D.courses.reduce((a, c) => a + [...c.items, ...c.lessons.flatMap(l => l.items)].filter(i => i.k === 'file' || i.k === 'audio').length, 0);
+  const cats = D.cats.filter(k => D.courses.some(c => c.cat === k.id));
+  const shown = cats.filter(k => cat === 'all' || k.id === cat);
+  return `<section class="hero"><div class="wrap">
+      <div><span class="tag">Начать здесь</span><h1>${esc(start.title)}</h1>
+        <p>Если вы недавно в клубе — начните с этого курса: ${esc(start.sub.toLowerCase())}.</p>
+        <a class="btn" href="#c-osnovy">Начать обучение</a>
+        <div class="stats"><span><b>${D.courses.length}</b>разделов</span><span><b>${nL}</b>уроков</span><span><b>${nV}</b>видео</span><span><b>${nF}</b>мануалов и аудио</span></div></div>
+      <img src="covers/${start.cover}.jpg" alt="">
+    </div></section>
+    <div class="wrap">
+      <div class="chips" role="toolbar" aria-label="Категории">
+        <button class="chip" data-cat="all" aria-pressed="${cat === 'all'}">Все</button>
+        ${cats.map(k => `<button class="chip" data-cat="${k.id}" aria-pressed="${cat === k.id}">${esc(k.title)}</button>`).join('')}
+      </div>
+      ${cat === 'all' ? `<section class="cat"><div class="hd"><h2>Все разделы</h2><span>Курсы, практики, эфиры и мануалы клуба</span></div><div class="grid">${D.courses.map(card).join('')}</div></section>`
+        : shown.map(k => `<section class="cat"><div class="hd"><h2>${esc(k.title)}</h2><span>${esc(k.sub)}</span></div>
+        <div class="grid">${D.courses.filter(c => c.cat === k.id).map(card).join('')}</div></section>`).join('')}
+    </div>`;
+}
+
+function coursePage(c) {
+  const k = D.cats.find(x => x.id === c.cat);
+  const t = c.teachers || [];
+  const les = c.lessons.length ? `<div class="panel"><h2>${DATED.includes(c.id) ? 'Записи' : 'Уроки'}</h2><ol class="les">${c.lessons.map((l, i) => {
+      const th = firstThumb(l);
+      const lab = DATED.includes(c.id) ? fmtDate(l.date) || 'Запись' : `Урок ${i + 1}`;
+      return `<li><a href="#l-${l.id}">${th ? `<img src="${th}" alt="" loading="lazy">` : '<span class="ph"></span>'}<span><span class="n">${esc(lab)}${l.teacher ? ' · ' + esc(l.teacher) : ''}</span><b>${esc(l.title)}</b></span></a></li>`;
+    }).join('')}</ol></div>` : '';
+  const ms = (c.manuals || []).map(id => D.manuals.find(m => m.id === id)).filter(Boolean);
+  const mp = ms.length ? `<div class="panel"><h2>Мануалы ${c.id === 'retreats' ? 'по ретритам' : 'к курсу'}</h2><div class="mans">${ms.map(m => manual(m)).join('')}</div></div>` : '';
+  const body = (c.items.length ? `<div class="panel doc">${doc(c.items)}</div>` : '');
+  if (c.id === 'manuals') return `<div class="wrap">
+    <nav class="crumbs"><a href="#top">Библиотека</a><span>›</span><span>${esc(k.title)}</span></nav>
+    <div class="chead"><img src="covers/${c.cover}.jpg" alt=""><div><h1>${esc(c.title)}</h1><p>${esc(c.sub)}</p></div></div>
+    <div class="panel" style="margin-top:28px"><h2>Все мануалы</h2><p class="note" style="margin:-6px 0 14px">Под мануалом — курсы, к которым он относится. Там он тоже есть.</p><div class="mans">${D.manuals.map(m => manual(m, true)).join('')}</div></div></div>`;
+  return `<div class="wrap">
+    <nav class="crumbs"><a href="#top">Библиотека</a><span>›</span><span>${esc(k.title)}</span></nav>
+    <div class="chead"><img src="covers/${c.cover}.jpg" alt=""><div><h1>${esc(c.title)}</h1><p>${esc(c.sub)}</p>
+      ${t.length ? `<div class="who"><b>Преподаватели:</b> ${esc(t.join(', '))}</div>` : ''}${hasVideo(c) ? tgNote() : ''}</div></div>
+    <div class="cols">${c.lessons.length ? les + `<div class="side">${mp}${body}</div>` : `<div class="side">${mp}${body}</div>`}</div></div>`;
+}
+
+function lessonPage(c, i) {
+  const l = c.lessons[i], p = c.lessons[i - 1], n = c.lessons[i + 1];
+  return `<div class="wrap">
+    <nav class="crumbs"><a href="#top">Библиотека</a><span>›</span><a href="#c-${c.id}">${esc(c.title)}</a><span>›</span><span>${DATED.includes(c.id) ? esc(fmtDate(l.date) || 'Запись') : 'Урок ' + (i + 1)}</span></nav>
+    <div class="panel doc" style="max-width:none">
+      <h1 style="font-size:clamp(26px,3.4vw,40px)">${esc(l.title)}</h1>
+      ${l.teacher ? `<p style="color:var(--mute);margin-top:8px">${DATED.includes(c.id) ? 'Спикер' : 'Преподаватель'}: ${esc(l.teacher)}</p>` : ''}
+      <div style="max-width:780px;margin-top:20px">${doc(l.items)}</div>
+    </div>
+    <div class="pager">${p ? `<a href="#l-${p.id}"><small>← Предыдущий урок</small>${esc(p.title)}</a>` : '<span></span>'}${n ? `<a class="nx" href="#l-${n.id}"><small>Следующий урок →</small>${esc(n.title)}</a>` : `<a class="nx" href="#c-${c.id}"><small>Курс завершён</small>Вернуться к курсу</a>`}</div>
+  </div>`;
+}
+
+function search(q) {
+  const s = q.toLowerCase();
+  const hits = [];
+  for (const c of D.courses) {
+    const txt = [c.title, c.sub, ...(c.teachers || [])].join(' ').toLowerCase();
+    if (txt.includes(s)) hits.push(`<a href="#c-${c.id}"><b>${esc(c.title)}</b><br><small>Курс · ${esc(meta(c))}</small></a>`);
+    c.lessons.forEach((l, i) => {
+      const lt = [l.title, l.teacher, ...l.items.map(x => x.t || plain(x.s) || x.n || '')].join(' ').toLowerCase();
+      if (lt.includes(s)) hits.push(`<a href="#l-${l.id}"><b>${esc(l.title)}</b><br><small>${esc(c.title)} · урок ${i + 1}${l.teacher ? ' · ' + esc(l.teacher) : ''}</small></a>`);
+    });
+    for (const f of [...c.items].filter(x => x.k === 'file' || x.k === 'audio'))
+      if (f.n.toLowerCase().includes(s)) hits.push(`<a href="#c-${c.id}"><b>${esc(f.n)}</b><br><small>${f.k === 'audio' ? 'Аудио' : 'Мануал'} · ${esc(c.title)}</small></a>`);
+  }
+  for (const m of D.manuals) if ([m.title, m.author, m.desc].join(' ').toLowerCase().includes(s)) hits.push(`<a href="#c-manuals"><b>${esc(m.title)}</b><br><small>Мануал${m.author ? ' · ' + esc(m.author) : ''}</small></a>`);
+  return `<div class="wrap"><nav class="crumbs"><a href="#top">Библиотека</a><span>›</span><span>Поиск</span></nav>
+    <h2>Найдено: ${hits.length}</h2>${hits.length ? `<div class="hits">${hits.slice(0, 80).join('')}</div>` : '<p class="empty">Ничего не нашлось. Попробуйте другое слово — например, имя преподавателя.</p>'}</div>`;
+}
+
+function render() {
+  const h = location.hash.slice(1), q = $('#q').value.trim();
+  let html;
+  if (q.length > 1) html = search(q);
+  else if (h.startsWith('c-') && course(h.slice(2))) html = coursePage(course(h.slice(2)));
+  else if (h.startsWith('l-')) {
+    for (const c of D.courses) { const i = c.lessons.findIndex(l => l.id === h.slice(2)); if (i > -1) { html = lessonPage(c, i); break; } }
+  }
+  $('#view').innerHTML = html || home();
+  if (!q) window.scrollTo(0, 0);
+}
+
+function gate(on) {
+  $('#gate').hidden = !on; $('#app').hidden = on;
+  if (!on) render();
+}
+
+$('#view').addEventListener('click', e => {
+  const ch = e.target.closest('.chip');
+  if (ch) { cat = ch.dataset.cat; const y = scrollY; render(); scrollTo(0, y); return; }
+  const v = e.target.closest('button.vid');
+  if (v) v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen title="Видео"></iframe>`;
+});
+$('#q').addEventListener('input', render);
+addEventListener('hashchange', () => { $('#q').value = ''; render(); });
+$('#login').addEventListener('click', () => { try { sessionStorage.mcIn = 1 } catch (e) {} gate(false); });
+$('#logout').addEventListener('click', () => { try { sessionStorage.removeItem('mcIn') } catch (e) {} gate(true); });
+
+fetch('content.json').then(r => r.json()).then(d => {
+  D = d;
+  $('#gateCovers').innerHTML = D.courses.slice(0, 9).map(c => `<img src="covers/${c.cover}.jpg" alt="">`).join('');
+  let inn = false; try { inn = !!sessionStorage.mcIn } catch (e) {}
+  gate(!inn);
+}).catch(() => { document.body.innerHTML = '<p style="padding:40px">Не удалось загрузить библиотеку. Обновите страницу.</p>'; });
+}
+</script>
+</body>
+</html>
