@@ -160,19 +160,21 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px}
 @media(max-width:640px){header{position:static}header .me{margin-left:auto}#q{order:3;flex-basis:100%}.me .dot+span{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+h1,h2,h3,.ct,.cd b{text-wrap:balance}
+#gate h1{font-size:clamp(28px,3.5vw,46px)}
 </style>
 </head>
 <body>
 <div id="gate" hidden>
   <div class="l">
     <img class="logo" src="logo.png" alt="Клуб медитации АКМ">
-    <h1>Библиотека Клуба медитации АКМ</h1>
-    <p>Курсы, уроки, аудиомедитации, скрипты, эфиры и мануалы клуба — в одном месте. Доступ открыт участникам клуба.</p>
+    <h1>Библиотека<br>Клуба&nbsp;медитации&nbsp;АКМ</h1>
+    <p>Курсы, уроки, аудиомедитации, скрипты, эфиры и&nbsp;мануалы клуба&nbsp;— в&nbsp;одном месте. Доступ открыт участникам клуба.</p>
     <div class="acts">
       <button class="btn tg" id="login"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M9.8 15.6l-.4 5.2c.6 0 .8-.3 1.1-.6l2.6-2.5 5.4 4c1 .5 1.7.3 2-.9L24 3.6c.3-1.5-.6-2.1-1.6-1.7L1.2 10.1c-1.4.6-1.4 1.4-.2 1.8l5.4 1.7L19 5.7c.6-.4 1.1-.2.7.2z"/></svg>Войти через Telegram</button>
       <a class="sub" href="https://t.me/Meditation_club_acm_bot?start=649c00d0dbae8e42c708b9d4">Ещё нет подписки? Вступить в клуб</a>
     </div>
-    <p class="demo">Прототип: вход пока без проверки. На сайте Telegram сверит, что вы в канале клуба.</p>
+    <p class="demo">Прототип: вход пока без проверки. На&nbsp;сайте Telegram сверит, что вы&nbsp;в&nbsp;канале клуба.</p>
   </div>
   <div class="r" id="gateCovers"></div>
 </div>
@@ -196,7 +198,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px}
 const LIVE = /classicwisdomacademy\.com$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
 const FILES = LIVE && !location.hostname.startsWith('staircase.'); // демо на staircase — без PDF/аудио
 const $ = s => document.querySelector(s);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// смысловые переносы: короткие предлоги/союзы и тире не остаются на краю строки
+const NB = /(^|[\s(«"])(и|а|в|во|с|со|к|ко|у|о|об|от|до|по|на|за|из|не|ни|но|для|без|при|под|над|про|как|или)\s+/giu;
+const typo = s => String(s ?? '').replace(NB, '$1$2\u00a0').replace(NB, '$1$2\u00a0').replace(/\s+([—–])\s/g, '\u00a0$1 ');
+const esc = s => typo(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let D = null, cat = 'all';
 
 const ytId = u => (u.match(/(?:youtu\.be\/|v=|\/live\/|\/embed\/)([\w-]{11})/) || [])[1];
