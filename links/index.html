@@ -74,6 +74,30 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.16)}
 
 footer{text-align:center;margin-top:28px;font-size:13px;color:#2f2628;font-weight:400;text-shadow:0 1px 10px rgba(255,255,255,.9)}
 footer a{color:inherit}
+
+/* подарок сбоку */
+.gift{position:fixed;z-index:20;right:max(10px,calc(50% - 440px));bottom:calc(18px + env(safe-area-inset-bottom));width:104px;background:none;border:0;cursor:pointer;
+ font-family:inherit;display:flex;flex-direction:column;align-items:center;filter:drop-shadow(0 8px 14px rgba(60,20,28,.38))}
+.gift svg{width:88px;height:92px;overflow:visible;animation:sway 4.5s ease-in-out infinite;transform-origin:50% 100%}
+.gift .lid{transform-origin:50% 40%;transition:transform .35s}
+.gift:hover .lid{transform:translateY(-7px) rotate(-6deg)}
+.gift b::first-letter{text-transform:uppercase}.gift b{display:block;margin-top:-5px;background:#fffdf9;color:var(--wine);border:1.5px solid var(--gold);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:600;white-space:nowrap}
+@keyframes sway{0%,78%,100%{transform:rotate(0)}82%{transform:rotate(-7deg)}86%{transform:rotate(6deg)}90%{transform:rotate(-4deg)}94%{transform:rotate(3deg)}}
+.veil{position:fixed;inset:0;z-index:30;background:rgba(45,22,27,.55);display:none;align-items:flex-end;justify-content:center;padding:14px}
+.veil.on{display:flex}
+@media(min-width:640px){.veil{align-items:center}}
+.box{position:relative;width:100%;max-width:400px;background:#fffdf9;border-radius:26px;padding:24px 20px 20px;text-align:center;animation:up .35s ease-out}
+@keyframes up{from{transform:translateY(60px);opacity:0}}
+.box img{width:132px;border-radius:12px;box-shadow:0 10px 26px rgba(60,20,28,.3);transform:rotate(-4deg);margin:2px 0 18px}
+.box h2{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:30px;line-height:1.15;color:var(--wine)}
+.box p{font-size:16px;line-height:1.5;margin:10px 0 18px}
+.box a{display:block;background:var(--wine);color:#fff;text-decoration:none;border-radius:99px;padding:16px;font-size:17px;font-weight:600}
+.box small{display:block;margin-top:10px;font-size:14px;color:var(--muted)}
+.box .x{position:absolute;right:10px;top:10px;width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;color:var(--muted);cursor:pointer}
+.wrap{padding-bottom:150px}
+@media(max-width:639px){.gift{width:76px;right:8px}.gift svg{width:58px;height:61px}.gift b{font-size:13px;padding:4px 10px}.gift i{display:none}}
+.gift:focus:not(:focus-visible){outline:none}
+@media(prefers-reduced-motion:reduce){.gift svg,.box{animation:none}}
 </style>
 </head>
 <body>
@@ -180,7 +204,18 @@ const SOCIAL = [
   { name: "TikTok",    url: "https://tiktok.com/@classicwisdomacademy" },
   { name: "Facebook",  url: "https://www.facebook.com/groups/144546875739564/" },
 ];
+/* Откуда пришёл человек. Адрес без метки = Instagram, /links/?from=telegram = Telegram-канал, /links/?from=youtube = YouTube.
+   gift — код ссылки на подарок в боте, channel — ссылка на канал для подсчёта вступлений. */
+const SOURCES = {
+  instagram: { medium: "bio",     gift: "dar_posv_instagram", channel: "https://t.me/+hB989iAydAZhOGVi" },
+  telegram:  { medium: "channel", gift: "dar_posv_telegram",  channel: "https://t.me/classicwisdomacademy" },
+  youtube:   { medium: "links",   gift: "dar_posv_youtube",   channel: "https://t.me/+n2UBse6356g1MWMy" },
+};
 /* ================== дальше трогать не нужно ================== */
+const from = new URLSearchParams(location.search).get('from');
+const SRC_NAME = Object.hasOwn(SOURCES, from) ? from : 'instagram';
+const SRC = SOURCES[SRC_NAME];
+SOCIAL.find(s => s.name === "Telegram").url = SRC.channel;
 
 const ICONS = {
   "Сайт":'<path d="M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3z"/>',
@@ -191,11 +226,11 @@ const ICONS = {
   "Facebook":'<path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/>'
 };
 
-/* метки, чтобы в статистике лендингов было видно переходы из Instagram */
+/* метки, чтобы в статистике лендингов было видно, откуда пришёл человек */
 function tag(u){
   try{ const x=new URL(u);
     if(/classicwisdomacademy\.com$/.test(x.hostname) && !x.searchParams.has('utm_source')){
-      x.searchParams.set('utm_source','instagram'); x.searchParams.set('utm_medium','bio'); }
+      x.searchParams.set('utm_source',SRC_NAME); x.searchParams.set('utm_medium',SRC.medium); }
     return x.toString(); }catch(e){ return u; }
 }
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
@@ -218,6 +253,23 @@ document.getElementById('list').innerHTML = LINKS.map(l => {
   if (!l.url) return '';
   return `<a class="card${l.hot?' hot':''}" href="${esc(tag(l.url))}" target="_blank" rel="noopener">${img}<div class="txt">${badge}<div class="t">${esc(l.title)}</div>${l.sub?`<div class="s">${esc(l.sub)}</div>`:''}</div>${arrow}</a>`;
 }).join('');
+</script>
+
+<button class="gift" id="gift" aria-haspopup="dialog"><svg viewBox="0 0 88 92" aria-hidden="true">
+<rect x="10" y="42" width="68" height="46" rx="6" fill="#8a2a3b"/><rect x="10" y="42" width="68" height="8" fill="#5b2831" opacity=".45"/><rect x="37" y="42" width="14" height="46" fill="#e3b95f"/>
+<g class="lid"><rect x="5" y="27" width="78" height="18" rx="5" fill="#a23548"/><rect x="36" y="27" width="16" height="18" fill="#f0cb78"/>
+<path d="M44 27C32 27 16 22 18 11 20 2 36 6 44 27z" fill="#e3b95f"/><path d="M44 27C56 27 72 22 70 11 68 2 52 6 44 27z" fill="#f0cb78"/><path d="M42 25C35 23 24 20 25 13 27 9 36 13 42 25zM46 25C53 23 64 20 63 13 61 9 52 13 46 25z" fill="#b8892f"/><circle cx="44" cy="26" r="6" fill="#d9ab4f"/></g></svg><b><i style="font-style:normal">Вам </i>подарок</b></button>
+<div class="veil" id="veil"><div class="box" role="dialog" aria-modal="true" aria-labelledby="gt"><button class="x" id="gx" aria-label="Закрыть">×</button>
+<img src="img/gift-posvyaschenie.jpg" alt="Обложка памятки «Сила посвящения»"><h2 id="gt">Сила посвящения</h2>
+<p>Памятка о&nbsp;том,<br>как сохранить свои добрые дела<br>и&nbsp;направить их к&nbsp;большой цели</p>
+<a id="ga" href="https://t.me/ACI_bbot?start=dar_posv_instagram" target="_blank" rel="noopener">Забрать подарок</a><small>PDF придёт в&nbsp;Telegram, бесплатно</small></div></div>
+<script>
+/* подарок сбоку: код ссылки в боте зависит от источника (SOURCES) */
+{document.getElementById('ga').href='https://t.me/ACI_bbot?start='+SRC.gift;
+const v=document.getElementById('veil'),g=document.getElementById('gift'),x=document.getElementById('gx');
+const show=()=>{v.classList.add('on');x.focus({preventScroll:true})},hide=()=>{v.classList.remove('on');g.focus({preventScroll:true})};
+g.onclick=show;x.onclick=hide;v.onclick=e=>{if(e.target===v)hide()};addEventListener('keydown',e=>{if(e.key==='Escape'&&v.classList.contains('on'))hide()});
+}
 </script>
 </body>
 </html>
