@@ -89,7 +89,7 @@ footer a{color:inherit}
 .box{position:relative;width:100%;max-width:400px;background:#fffdf9;border-radius:26px;padding:24px 20px 20px;text-align:center;animation:up .35s ease-out}
 @keyframes up{from{transform:translateY(60px);opacity:0}}
 .box img{width:132px;border-radius:12px;box-shadow:0 10px 26px rgba(60,20,28,.3);transform:rotate(-4deg);margin:2px 0 18px}
-.box h2{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:30px;line-height:1.15;color:var(--wine)}
+.box h2{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:30px;line-height:1.15;color:var(--wine);text-wrap:balance}
 .box p{font-size:16px;line-height:1.5;margin:10px 0 18px}
 .box a{display:block;background:var(--wine);color:#fff;text-decoration:none;border-radius:99px;padding:16px;font-size:17px;font-weight:600}
 .box small{display:block;margin-top:10px;font-size:14px;color:var(--muted)}
@@ -209,7 +209,12 @@ const SOCIAL = [
 const SOURCES = {
   instagram: { medium: "bio",     gift: "dar_posv_instagram", channel: "https://t.me/+hB989iAydAZhOGVi" },
   telegram:  { medium: "channel", gift: "dar_posv_telegram",  channel: "https://t.me/classicwisdomacademy" },
-  youtube:   { medium: "links",   gift: "dar_posv_youtube",   channel: "https://t.me/+n2UBse6356g1MWMy" },
+  youtube:   { medium: "links",   gift: "dar_4sily_youtube", present: "sily",   channel: "https://t.me/+n2UBse6356g1MWMy" },
+};
+/* Подарки в коробке. По умолчанию «Сила посвящения»; другой подарок задаётся полем present в SOURCES. */
+const PRESENTS = {
+  sily: { img: "gift-4sily.jpg", title: "Как очистить негативное семя",
+          text: "Гид по&nbsp;методу 4&nbsp;сил:<br>что делать, если вы уже посадили<br>плохое семя" },
 };
 /* ================== дальше трогать не нужно ================== */
 const from = new URLSearchParams(location.search).get('from');
@@ -266,6 +271,8 @@ document.getElementById('list').innerHTML = LINKS.map(l => {
 <script>
 /* подарок сбоку: код ссылки в боте зависит от источника (SOURCES) */
 {document.getElementById('ga').href='https://t.me/ACI_bbot?start='+SRC.gift;
+const pr=PRESENTS[SRC.present];
+if(pr){const i=document.querySelector('.box img');i.src='img/'+pr.img;i.alt='Обложка: '+pr.title;document.getElementById('gt').textContent=pr.title;document.querySelector('.box p').innerHTML=pr.text;}
 const v=document.getElementById('veil'),g=document.getElementById('gift'),x=document.getElementById('gx');
 const show=()=>{v.classList.add('on');x.focus({preventScroll:true})},hide=()=>{v.classList.remove('on');g.focus({preventScroll:true})};
 g.onclick=show;x.onclick=hide;v.onclick=e=>{if(e.target===v)hide()};addEventListener('keydown',e=>{if(e.key==='Escape'&&v.classList.contains('on'))hide()});
