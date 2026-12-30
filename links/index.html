@@ -120,7 +120,8 @@ footer a{color:inherit}
    ВСЁ, ЧТО НУЖНО МЕНЯТЬ, — ЗДЕСЬ.
    Одна строка { … } = одна кнопка. Порядок на странице = порядок здесь.
    title — заголовок, sub — подпись, url — ссылка, img — картинка из папки img/.
-   hot: true — выделенная бордовая карточка.
+   Первая карточка на странице сама становится бордовой.
+   Место карточки «18 курсов» для каждой соцсети — coursesPlace в SOURCES (1 = первая, 2 = вторая).
    badge + until — плашка, которая сама исчезнет после даты (по Вене).
    buttons — несколько маленьких кнопок внутри одной карточки.
    Пустая ссылка url: "" — карточка не показывается (маленькая кнопка — показывается бледной).
@@ -129,7 +130,7 @@ const LINKS = [
   /* слова как в заставке рилсов: «18 курсов „Как работает карма“, как у монахов в Тибете» */
   { title: "18 бесплатных курсов\n«Как работает карма»",
     sub: "Как у монахов в Тибете. Курсы ACI на нашей платформе AKM Study",
-    img: "logo.webp", hot: true,
+    img: "logo.webp", id: "courses",
     buttons: [
       { label: "Русский",     url: "https://ru.classicwisdomacademy.com/course/vitrina" },
       { label: "Українська",  url: "https://ua.classicwisdomacademy.com/course/vitrina" }
@@ -210,10 +211,10 @@ const SOCIAL = [
 /* Откуда пришёл человек. Адрес без метки = Instagram, /links/?from=telegram = Telegram-канал, /links/?from=youtube = YouTube.
    gift — код ссылки на подарок в боте, channel — ссылка на канал для подсчёта вступлений. */
 const SOURCES = {
-  instagram: { medium: "bio",     gift: "dar_posv_instagram", channel: "https://t.me/+hB989iAydAZhOGVi" },
-  telegram:  { medium: "channel", gift: "dar_posv_telegram",  channel: "https://t.me/classicwisdomacademy" },
-  youtube:   { medium: "links",   gift: "dar_4sily_youtube", present: "sily",   channel: "https://t.me/+n2UBse6356g1MWMy" },
-  tiktok:    { medium: "bio",     gift: "dar_4sily_tiktok",  present: "sily",   channel: "https://t.me/+XNcBOLj9B1swMTI6" },
+  instagram: { coursesPlace: 2, medium: "bio",     gift: "dar_posv_instagram", channel: "https://t.me/+hB989iAydAZhOGVi" },
+  telegram:  { coursesPlace: 2, medium: "channel", gift: "dar_posv_telegram",  channel: "https://t.me/classicwisdomacademy" },
+  youtube:   { coursesPlace: 1, medium: "links",   gift: "dar_4sily_youtube", present: "sily",   channel: "https://t.me/+n2UBse6356g1MWMy" },
+  tiktok:    { coursesPlace: 1, medium: "bio",     gift: "dar_4sily_tiktok",  present: "sily",   channel: "https://t.me/+XNcBOLj9B1swMTI6" },
 };
 /* Подарки в коробке. По умолчанию «Сила посвящения»; другой подарок задаётся полем present в SOURCES. */
 const PRESENTS = {
@@ -225,6 +226,8 @@ const from = new URLSearchParams(location.search).get('from');
 const SRC_NAME = Object.hasOwn(SOURCES, from) ? from : 'instagram';
 const SRC = SOURCES[SRC_NAME];
 SOCIAL.find(s => s.name === "Telegram").url = SRC.channel;
+LINKS.splice(SRC.coursesPlace - 1, 0, LINKS.splice(LINKS.findIndex(l => l.id === 'courses'), 1)[0]);
+LINKS[0].hot = true;
 
 const ICONS = {
   "Сайт":'<path d="M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3z"/>',
