@@ -123,6 +123,7 @@ b,strong{font-weight:800}
 .mnav .langs{display:none;margin:8px 6px 4px;padding-top:10px;border-top:1px solid var(--line-l)}
 @media (max-width:1500px){.dnav{display:none}.menu-btn{display:inline-flex;margin-left:auto}}
 @media (max-width:640px){.brand-txt{display:none}.hdr-in>.langs{display:none}.mnav .langs{display:flex}}
+@media (min-width:641px) and (max-width:900px){.brand-txt{display:none}}
 @media (max-width:640px){.hdr-in{gap:8px}.hdr .btn{padding:0 16px}}
 @media (max-width:440px){.menu-txt{display:none}.menu-btn{padding:0 13px}.hdr .btn{padding:0 14px;font-size:13px}}
 @media (max-width:340px){.cta-long{display:none}}
@@ -1216,8 +1217,8 @@ b,strong{font-weight:800}
     document.getElementById('rCent').textContent='≈ '+fmt(cap*.05*100)+' $';
     paint(amt);paint(yrs);}
   document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
-    if(mode==='o'){amt.max=5000;amt.step=50;if(+amt.value<100)amt.value=500;document.querySelector('#amt + .scale').lastElementChild.textContent='5 000 $';}
-    else{amt.max=500;amt.step=5;if(+amt.value>500)amt.value=20;document.querySelector('#amt + .scale').lastElementChild.textContent='500 $';}
+    if(mode==='o'){amt.max=5000;amt.min=50;amt.step=50;if(+amt.value<100)amt.value=500;document.querySelector('#amt + .scale').lastElementChild.textContent='5 000 $';}
+    else{amt.max=500;amt.min=5;amt.step=5;if(+amt.value>500)amt.value=20;document.querySelector('#amt + .scale').lastElementChild.textContent='500 $';}
     calc();});});
   amt.addEventListener('input',calc);yrs.addEventListener('input',calc);calc();
 

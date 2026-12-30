@@ -126,6 +126,9 @@ b,strong{font-weight:800}
 @media (max-width:640px){.hdr-in{gap:8px}.hdr .btn{padding:0 16px}}
 @media (max-width:440px){.menu-txt{display:none}.menu-btn{padding:0 13px}.hdr .btn{padding:0 14px;font-size:13px}}
 @media (max-width:340px){.cta-long{display:none}}
+@media (min-width:641px) and (max-width:900px){.brand-txt{display:none}}
+.math .row span,.mini span,.stat .lbl,.stat .sm{-webkit-hyphens:auto;hyphens:auto}
+.ftr-in{overflow-wrap:anywhere}
 
 /* fixed misty-mountain backdrop */
 .sky-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
@@ -419,6 +422,7 @@ b,strong{font-weight:800}
 .mini span{display:block;margin-top:4px;line-height:1.4;font-size:13.5px;color:var(--text-lm)}
 .family{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;margin-bottom:16px}
 .family img{width:84px;height:84px;border-radius:50%;background:var(--white);object-fit:cover;box-shadow:0 0 0 4px rgba(221,174,53,.3)}
+.family .btn{white-space:nowrap}
 .family .plus{font-family:var(--display);font-size:28px;color:var(--gold-d)}
 
 /* 07 calculator */
@@ -556,6 +560,7 @@ b,strong{font-weight:800}
   .stars{display:none}
 }
 </style>
+</head>
 <body>
 <div class="sky-bg" aria-hidden="true"></div>
 
@@ -626,7 +631,7 @@ b,strong{font-weight:800}
   <section class="fstats" aria-label="Der Fonds in Zahlen">
     <div class="fstats-in">
       <div><b>127.720 $</b><span>Kapital des Fonds</span></div>
-      <div><b>+35%</b><span>Kapitalwachstum im Jahr 2026</span></div>
+      <div><b>+35&nbsp;%</b><span>Kapitalwachstum im Jahr 2026</span></div>
       <div><b>3.000.000 $</b><span>unser Ziel</span></div>
     </div>
   </section>
@@ -640,7 +645,7 @@ b,strong{font-weight:800}
             <span class="eyebrow">Was ist ein Stiftungsfonds?</span>
             <h2>Der Baum bleibt – <span class="grad">wir ernten die Früchte</span></h2>
           </div>
-          <p>Ein Endowment oder Stiftungsfonds ist ein besonderer Fonds, dessen Kapital nicht verbraucht wird. Es wird angelegt, und die Organisation lebt nur von den Erträgen. So arbeitet der Fonds ohne Ende.</p>
+          <p>Ein Endowment oder Stiftungsfonds ist ein besonderer Fonds, dessen Kapital nicht verbraucht wird. Es wird angelegt, und die Organisation lebt nur von den Erträgen. So arbeitet der Fonds zeitlich unbegrenzt.</p>
         </div>
         <div class="how">
           <div class="flow reveal">
@@ -708,7 +713,7 @@ b,strong{font-weight:800}
       <div class="timeline reveal" aria-label="Zeitleiste">
         <div class="tl-line"></div>
         <div class="tl-items">
-          <div><b>1096</b><i></i><span>Oxford: erste Belege für Lehre</span></div>
+          <div><b>1096</b><i></i><span>Oxford: erste Belege für den Lehrbetrieb</span></div>
           <div><b>1209</b><i></i><span>Cambridge</span></div>
           <div><b>1636</b><i></i><span>Harvard</span></div>
           <div><b>1701</b><i></i><span>Yale</span></div>
@@ -724,15 +729,15 @@ b,strong{font-weight:800}
           <div class="num">56,9 Mrd.<small>$</small></div>
           </div><img class="uni uni-harvard" src="../img/uni-harvard.webp" alt="Memorial Hall der Harvard University" loading="lazy"></div>
           <p class="story">Alles begann mit einem einzigen Testament. 1638 hinterließ der junge Geistliche John Harvard dem College die Hälfte seines Vermögens – rund 780 Pfund – und eine Bibliothek mit 400 Büchern. Heute ist der Harvard-Fonds das größte Universitäts-Endowment der Welt.</p>
-          <div class="kpis"><span>≈ 5% des Kapitals pro Jahr – für den Betrieb der Universität</span><span>≈ 40% aller Einnahmen von Harvard</span></div>
+          <div class="kpis"><span>≈ 5&nbsp;% des Kapitals pro Jahr – für den Betrieb der Universität</span><span>≈ 40&nbsp;% aller Einnahmen von Harvard</span></div>
         </article>
         <article class="card glass reveal">
           <div class="ihead"><div class="itxt">
           <div class="top"><h3>Yale University</h3><span class="yr">seit 1701</span></div>
           <div class="num">44,1 Mrd.<small>$</small></div>
           </div><img class="uni uni-yale" src="../img/uni-yale.webp" alt="Harkness Tower der Yale University" loading="lazy"></div>
-          <p class="story">Yale entnimmt seinem Fonds jedes Jahr etwa 5,25% des Kapitals – das ist rund ein Drittel aller Einnahmen der Universität. Der Rest arbeitet weiter und wächst für künftige Generationen von Studierenden.</p>
-          <div class="kpis"><span>2,1 Mrd. $ für den Haushalt 2025</span><span>≈ 34% der Einnahmen</span></div>
+          <p class="story">Yale entnimmt seinem Fonds jedes Jahr etwa 5,25&nbsp;% des Kapitals – das ist rund ein Drittel aller Einnahmen der Universität. Der Rest arbeitet weiter und wächst für künftige Generationen von Studierenden.</p>
+          <div class="kpis"><span>2,1 Mrd. $ für den Haushalt 2025</span><span>≈ 34&nbsp;% der Einnahmen</span></div>
         </article>
         <article class="card glass reveal">
           <div class="ihead"><div class="itxt">
@@ -748,13 +753,13 @@ b,strong{font-weight:800}
           <div><div class="num">125 Jahre</div><span class="numlbl">lebt der Preis von den Erträgen des Fonds</span></div>
           </div><img class="uni uni-nobel" src="../img/uni-nobel.webp" alt="Alfred Nobel" loading="lazy"></div>
           <p class="story">Alfred Nobel verfügte in seinem Testament, sein Vermögen – mehr als 31 Mio. schwedische Kronen – in einen Fonds umzuwandeln und in sichere Wertpapiere anzulegen. Die Preise werden nur aus den Erträgen gezahlt. Das Kapital des Fonds ist auf 6,8 Mrd. Kronen gewachsen und arbeitet weiter.</p>
-          <div class="kpis"><span>Das Grundkapital wird nicht ausgegeben</span><span>Der Preis – aus den Erträgen</span></div>
+          <div class="kpis"><span>Das Grundkapital wird nicht ausgegeben</span><span>Preisgelder nur aus den Erträgen</span></div>
         </article>
       </div>
 
       <div class="lesson">
         <div class="reveal"><span class="n">01</span><p>Keine von ihnen hat mit Milliarden angefangen. Harvard begann mit 780 Pfund und einem Regal voller Bücher.</p></div>
-        <div class="reveal"><span class="n">02</span><p>Ihre Stärke liegt in der Zeit: Das Kapital wird nicht ausgegeben, und die Erträge fließen jedes Jahr zurück in die Sache.</p></div>
+        <div class="reveal"><span class="n">02</span><p>Ihre Stärke liegt in der Zeit: Das Kapital wird nicht ausgegeben, und die Erträge werden jedes Jahr wieder eingesetzt.</p></div>
         <div class="reveal"><span class="n">03</span><p>Aufgebaut haben sie Menschen, die über ihr eigenes Leben hinausgedacht haben. So wie ihr – jetzt.</p></div>
       </div>
       <p class="src">Quellen: <a href="https://finance.harvard.edu/endowment" target="_blank" rel="noopener">Harvard Finance</a>, <a href="https://oira.harvard.edu/?p=1322" target="_blank" rel="noopener">Harvard OIRA</a> (Stand 30.06.2025); <a href="https://news.yale.edu/2025/10/24/yale-reports-investment-return-fiscal-2025" target="_blank" rel="noopener">Yale News</a> (2025); <a href="https://www.ox.ac.uk/about/organisation/finance-and-funding" target="_blank" rel="noopener">University of Oxford</a>; <a href="https://nobelprize.org/financial-management" target="_blank" rel="noopener">Nobel Foundation</a> (Stand Ende 2024); <a href="https://en.wikipedia.org/wiki/John_Harvard" target="_blank" rel="noopener">John Harvard</a>. Fotos: Wikimedia Commons – Daderot (Harvard, Public Domain), Yale (Public Domain), <a href="https://commons.wikimedia.org/wiki/File:Radcliffe_Camera,_Oxford_-_Oct_2006.jpg" target="_blank" rel="noopener">Diliff</a> (Oxford, CC BY 2.5), Gösta Florman (Nobel, Public Domain).</p>
@@ -768,7 +773,7 @@ b,strong{font-weight:800}
         <div class="sec-head">
           <div>
             <span class="eyebrow">Ein Wort vom Leiter der AKM</span>
-            <h2>„Wir in der AKM wollen <span class="grad">genau dasselbe</span>“</h2>
+            <h2>„Wir bei der AKM wollen <span class="grad">genau dasselbe</span>“</h2>
           </div>
           <p>Maxim Jabali darüber, warum die AKM einen Fonds braucht, wie viel wir schon angespart haben und warum er für jeden von uns ein karmischer Partner ist.</p>
         </div>
@@ -792,9 +797,9 @@ b,strong{font-weight:800}
           </div>
         </div>
         <div class="quotes">
-          <figure class="q reveal"><p>So leben die großen Universitäten – Harvard, Princeton. Das sind gemeinnützige Organisationen, die vom passiven Einkommen ihres Fonds leben. Und wir in der AKM wollen genau dasselbe.</p><figcaption class="who">Maxim Jabali</figcaption></figure>
-          <figure class="q k reveal"><p>Wie der Nobelpreis: Es gibt ihn schon sehr lange, weil nur das passive Einkommen ausgegeben wird, nicht das Grundkapital. Und unser Ziel in der AKM ist genau dasselbe.</p><figcaption class="who">Maxim Jabali</figcaption></figure>
-          <figure class="q reveal"><p>Woher habe ich schon ein Viertel passives Einkommen? Weil ich den Fonds der Ewigen Weisheit unterstütze. Er ist seit 2021 mein karmischer Partner.</p><figcaption class="who">Maxim Jabali</figcaption></figure>
+          <figure class="q reveal"><p>So leben die großen Universitäten – Harvard, Princeton. Das sind gemeinnützige Organisationen, die vom passiven Einkommen ihres Fonds leben. Und wir bei der AKM wollen genau dasselbe.</p><figcaption class="who">Maxim Jabali</figcaption></figure>
+          <figure class="q k reveal"><p>Wie der Nobelpreis: Es gibt ihn schon sehr lange, weil nur das passive Einkommen ausgegeben wird, nicht das Grundkapital. Und unser Ziel bei der AKM ist genau dasselbe.</p><figcaption class="who">Maxim Jabali</figcaption></figure>
+          <figure class="q reveal"><p>Woher kommt es, dass schon ein Viertel meines Einkommens passiv ist? Weil ich den Fonds der Ewigen Weisheit unterstütze. Er ist seit 2021 mein karmischer Partner.</p><figcaption class="who">Maxim Jabali</figcaption></figure>
           <figure class="q k wide reveal"><p>Nach euch, nach mir, nach uns allen wird es die ACI-Kurse immer noch geben. Genau das ist das Vermächtnis von Geshe Michael Roach, Peter Mörtl und Maria Mörtl. Für mich ist das ein richtig großartiges Ziel.</p><figcaption class="who">Maxim Jabali, Leiter der AKM</figcaption></figure>
         </div>
       </div>
@@ -815,7 +820,7 @@ b,strong{font-weight:800}
         <div class="card glass goal-main reveal" id="goalCard">
           <span class="eyebrow">Kapital des Fonds heute</span>
           <div class="goal-sum grad"><span data-count="127720">127.720</span><small> $</small></div>
-          <div class="prog" role="img" aria-label="4,3% des Ziels von 3.000.000 Dollar erreicht"><span class="fill" data-w="4.26"></span><span class="now">4,3% des Weges</span></div>
+          <div class="prog" role="img" aria-label="4,3 % des Ziels von 3.000.000 Dollar erreicht"><span class="fill" data-w="4.26"></span><span class="now">4,3&nbsp;% des Weges</span></div>
           <div class="marks">
             <span><b>2021</b>Start</span>
             <span><b>94.600 $</b>Anfang 2026</span>
@@ -830,7 +835,7 @@ b,strong{font-weight:800}
               <li><b>3.250 $</b><span>Spenden von Organisationen</span></li>
               <li><b>3.720 $</b><span>Anlageerträge</span></li>
             </ul>
-            <p>Das gesamte Wachstum stammt aus euren Beiträgen und den Erträgen des Fonds: Das Kapital ist in einem Jahr um rund 35% gewachsen.</p>
+            <p>Das gesamte Wachstum stammt aus euren Beiträgen und den Erträgen des Fonds: Das Kapital ist in einem Jahr um rund 35&nbsp;% gewachsen.</p>
           </div>
         </div>
         <div class="card glass reveal">
@@ -838,7 +843,7 @@ b,strong{font-weight:800}
           <div class="math" style="margin-top:16px">
             <div class="row"><b>3.000.000 $</b><span>Kapital des Fonds – wird niemals ausgegeben</span></div>
             <div class="eq">×</div>
-            <div class="row"><b>≈ 5%</b><span>pro Jahr – so viel entnimmt Harvard seinem Fonds</span></div>
+            <div class="row"><b>≈ 5&nbsp;%</b><span>pro Jahr – so viel entnimmt Harvard seinem Fonds</span></div>
             <div class="eq">=</div>
             <div class="row"><b>≈ 150.000 $</b><span>jedes Jahr für Kurse, Studierende und die Lehren – etwa das gesamte Jahresbudget der AKM</span></div>
           </div>
@@ -856,17 +861,17 @@ b,strong{font-weight:800}
             <span class="eyebrow">Was schon gewachsen ist</span>
             <h2>Unsere Ergebnisse – <span class="grad">euer Werk</span></h2>
           </div>
-          <p>Auch die Spenden für das Projekt „108.000 Arias“ fließen in den Fonds der Ewigen Weisheit. Das haben wir schon gemeinsam erreicht.</p>
+          <p>Auch die Spenden für das Projekt „108.000&nbsp;Arias“ fließen in den Fonds der Ewigen Weisheit. Das haben wir schon gemeinsam erreicht.</p>
         </div>
         <div class="family card card-w reveal">
           <img src="../../108000arias/img/logo-108-sm.png" width="84" height="84" alt="Logo des Projekts 108.000 Arias">
-          <p class="big">Das Projekt „108.000 Arias“ und der Fonds der Ewigen Weisheit sind eine gemeinsame Sache: Möglichst viele Menschen sollen die ACI-Kurse durchlaufen und die Leerheit direkt sehen.</p>
+          <p class="big">Das Projekt „108.000&nbsp;Arias“ und der Fonds der Ewigen Weisheit sind ein gemeinsames Anliegen: Möglichst viele Menschen sollen die ACI-Kurse durchlaufen und die Leerheit direkt sehen.</p>
           <a class="btn btn-line-d" href="../../108000arias/en/">Zum Projekt <span class="ar">→</span></a>
         </div>
         <div class="stats">
           <div class="stat hl reveal">
             <span class="num" data-count="147840">147.840<small>$</small></span>
-            <span class="lbl">gesammelt bei „108.000 Arias“</span>
+            <span class="lbl">gesammelt bei „108.000&nbsp;Arias“</span>
             <span class="sm">alle Spenden seit November 2022</span>
           </div>
           <div class="stat reveal">
@@ -939,7 +944,7 @@ b,strong{font-weight:800}
             <div class="scale"><span>5 $</span><span>500 $</span></div>
           </div>
           <div class="fld" id="yrsF">
-            <label for="yrs">Wie viele Jahre ich unterstütze</label>
+            <label for="yrs">Wie viele Jahre ihr unterstützt</label>
             <div class="val" id="yrsV">3 Jahre</div>
             <input type="range" id="yrs" min="1" max="20" step="1" value="3">
             <div class="scale"><span>1 Jahr</span><span>20 Jahre</span></div>
@@ -949,7 +954,7 @@ b,strong{font-weight:800}
           <div class="res"><span>Euer Beitrag zum Kapital des Fonds</span><b id="rCap">720 $</b></div>
           <div class="res"><span>Jedes Jahr bringt er der AKM</span><b id="rYear">≈ 36 $</b></div>
           <div class="res inf"><span>In 100 Jahren – und das ist erst der Anfang</span><b id="rCent">≈ 3.600 $</b></div>
-          <p class="note">Berechnet mit einem konservativen Satz von 5% pro Jahr, wie bei Harvard. Das Kapital bleibt dabei im Fonds und arbeitet weiter.</p>
+          <p class="note">Berechnet mit einem konservativen Satz von 5&nbsp;% pro Jahr, wie bei Harvard. Das Kapital bleibt dabei im Fonds und arbeitet weiter.</p>
         </div>
       </div>
     </div>
@@ -982,7 +987,7 @@ b,strong{font-weight:800}
           </div>
           <div class="way reveal">
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></span>
-            <h3>Erzählt es Freunden</h3>
+            <h3>Erzählt es euren Freunden</h3>
             <p>Teilt diese Seite mit Gleichgesinnten – so findet der Fonds neue Partner.</p>
             <button class="btn btn-line-d" type="button" id="shareBtn">Teilen</button>
           </div>
@@ -992,11 +997,11 @@ b,strong{font-weight:800}
         <div class="uses-row">
           <figure class="photo reveal"><img src="../img/hall.jpg" alt="Studierende der AKM bei einer Live-Veranstaltung" loading="lazy"><figcaption>Wofür die Erträge des Fonds verwendet werden – Kurse, Veranstaltungen, Studierende</figcaption></figure>
           <div class="card card-k reveal" style="display:flex;flex-direction:column;gap:14px;justify-content:center">
-            <span class="eyebrow">Die Erträge des Fonds fließen in</span>
+            <span class="eyebrow">So werden die Erträge verwendet</span>
             <ul class="dots">
-              <li>die Organisation von ACI-Kursen und Veranstaltungen mit Lehrern</li>
-              <li>die Unterstützung von Studierenden</li>
-              <li>die Technik unserer Projekte: Plattform, Dienste, App</li>
+              <li>Organisation von ACI-Kursen und Veranstaltungen mit den Lehrern</li>
+              <li>Unterstützung von Studierenden</li>
+              <li>Technik unserer Projekte: Plattform, Dienste, App</li>
             </ul>
             <a class="btn btn-ghost" href="https://t.me/+K4X97_PJIPwwY2Zi">Telegram-Kanal des Fonds <span class="ar">→</span></a>
           </div>
@@ -1088,10 +1093,10 @@ b,strong{font-weight:800}
       </div>
       <div class="faq">
         <details><summary>Was unterscheidet den Fonds von einer gewöhnlichen Spende?</summary><div class="ans"><p>Eine gewöhnliche Spende wird sofort ausgegeben. Ein Beitrag zum Fonds der Ewigen Weisheit wird Teil des Kapitals, das nicht verbraucht wird: Die AKM nutzt nur die Erträge daraus. Deshalb wirkt euer Beitrag jedes Jahr – ohne Ende.</p></div></details>
-        <details><summary>Wie hängen der Fonds und das Projekt „108.000 Arias“ zusammen?</summary><div class="ans"><p>Beides ist eine gemeinsame Sache der AKM. Auch die Spenden für „108.000 Arias“ fließen in den Fonds der Ewigen Weisheit. Mehr über das Projekt findet ihr auf <a href="../../108000arias/en/">seiner Seite</a>.</p></div></details>
-        <details><summary>Wie viel ist schon angespart, und was ist das Ziel?</summary><div class="ans"><p>Das Kapital des Fonds beträgt 127.720 $ (im Jahr 2026 ist es um rund 35% gewachsen). Das Ziel: innerhalb von 20 Jahren 3.000.000 $ aufzubauen – die Erträge aus dieser Summe reichen, um alle Ausgaben der AKM zu decken.</p></div></details>
+        <details><summary>Wie hängen der Fonds und das Projekt „108.000&nbsp;Arias“ zusammen?</summary><div class="ans"><p>Beides ist ein gemeinsames Anliegen der AKM. Auch die Spenden für „108.000&nbsp;Arias“ fließen in den Fonds der Ewigen Weisheit. Mehr über das Projekt findet ihr auf <a href="../../108000arias/en/">seiner Seite</a>.</p></div></details>
+        <details><summary>Wie viel ist schon angespart, und was ist das Ziel?</summary><div class="ans"><p>Das Kapital des Fonds beträgt 127.720 $ (im Jahr 2026 ist es um rund 35&nbsp;% gewachsen). Das Ziel: innerhalb von 20 Jahren 3.000.000 $ aufzubauen – die Erträge aus dieser Summe reichen, um alle Ausgaben der AKM zu decken.</p></div></details>
         <details><summary>Warum lieber monatlich?</summary><div class="ans"><p>Regelmäßige Beiträge lassen den Fonds planbar wachsen, und aus Sicht der Samen macht Regelmäßigkeit sie stärker. Auch ein einmaliger Beitrag ist sehr wertvoll – jeder Betrag wirkt ewig.</p></div></details>
-        <details><summary>Wo kann ich die Neuigkeiten des Fonds verfolgen?</summary><div class="ans"><p>Im <a href="https://t.me/+K4X97_PJIPwwY2Zi">Telegram-Kanal des Fonds</a>.</p></div></details>
+        <details><summary>Wo finde ich Neuigkeiten zum Fonds?</summary><div class="ans"><p>Im <a href="https://t.me/+K4X97_PJIPwwY2Zi">Telegram-Kanal des Fonds</a>.</p></div></details>
         <details><summary>Die Zahlung klappt nicht – was tun?</summary><div class="ans"><p>Prüft, ob genug Geld auf der Karte ist und ob Online-Zahlungen freigeschaltet sind. Wenn die Bank sagt, dass das Problem beim Zahlungsdienst liegt, schreibt an den Support: <a href="https://t.me/Ivanlord">@Ivanlord</a>.</p></div></details>
       </div>
     </div>
@@ -1215,8 +1220,8 @@ b,strong{font-weight:800}
     document.getElementById('rCent').textContent='≈ '+fmt(cap*.05*100)+' $';
     paint(amt);paint(yrs);}
   document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
-    if(mode==='o'){amt.max=5000;amt.step=50;if(+amt.value<100)amt.value=500;document.querySelector('#amt + .scale').lastElementChild.textContent='5.000 $';}
-    else{amt.max=500;amt.step=5;if(+amt.value>500)amt.value=20;document.querySelector('#amt + .scale').lastElementChild.textContent='500 $';}
+    if(mode==='o'){amt.max=5000;amt.min=50;amt.step=50;if(+amt.value<100)amt.value=500;document.querySelector('#amt + .scale').lastElementChild.textContent='5.000 $';}
+    else{amt.max=500;amt.min=5;amt.step=5;if(+amt.value>500)amt.value=20;document.querySelector('#amt + .scale').lastElementChild.textContent='500 $';}
     calc();});});
   amt.addEventListener('input',calc);yrs.addEventListener('input',calc);calc();
 
