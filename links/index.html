@@ -242,7 +242,9 @@ const ICONS = {
 function tag(u){
   try{ const x=new URL(u);
     if(/classicwisdomacademy\.com$/.test(x.hostname) && !x.searchParams.has('utm_source')){
-      x.searchParams.set('utm_source',SRC_NAME); x.searchParams.set('utm_medium',SRC.medium); }
+      x.searchParams.set('utm_source',SRC_NAME); x.searchParams.set('utm_medium',SRC.medium);
+      /* отчёт платформы «Откуда пришли» собран по названию кампании */
+      if(/^(ru|ua)\./.test(x.hostname)) x.searchParams.set('utm_campaign','18_kursov'); }
     return x.toString(); }catch(e){ return u; }
 }
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
