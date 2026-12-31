@@ -208,7 +208,7 @@ const SOCIAL = [
   { name: "TikTok",    url: "https://tiktok.com/@classicwisdomacademy" },
   { name: "Facebook",  url: "https://www.facebook.com/groups/144546875739564/" },
 ];
-/* Откуда пришёл человек. Адрес без метки = Instagram, /links/?from=telegram = Telegram-канал, /links/?from=youtube = YouTube, ?from=tiktok = TikTok, ?from=email = рассылка.
+/* Откуда пришёл человек. Адрес без метки = Instagram, /links/?from=telegram = Telegram-канал, /links/?from=youtube = YouTube, ?from=tiktok = TikTok, ?from=email = рассылка по почте, ?from=bot = рассылка в боте.
    gift — код ссылки на подарок в боте, channel — ссылка на канал для подсчёта вступлений. */
 const SOURCES = {
   instagram: { coursesPlace: 2, medium: "bio",     gift: "dar_posv_instagram", channel: "https://t.me/+hB989iAydAZhOGVi" },
@@ -216,6 +216,7 @@ const SOURCES = {
   youtube:   { coursesPlace: 1, medium: "links",   gift: "dar_4sily_youtube", present: "sily",   channel: "https://t.me/+n2UBse6356g1MWMy" },
   tiktok:    { coursesPlace: 1, medium: "bio",     gift: "dar_4sily_tiktok",  present: "sily",   channel: "https://t.me/+XNcBOLj9B1swMTI6" },
   email:     { coursesPlace: 2, medium: "newsletter", gift: "dar_posv_email", channel: "https://t.me/+DFveGKSe2_NhODk6" },
+  bot:       { coursesPlace: 2, medium: "broadcast", gift: "dar_posv_bot", channel: "https://t.me/+UkMKKXq3KolmM2Yy" },
 };
 /* Подарки в коробке. По умолчанию «Сила посвящения»; другой подарок задаётся полем present в SOURCES. */
 const PRESENTS = {
